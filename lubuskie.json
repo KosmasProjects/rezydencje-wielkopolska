@@ -1,0 +1,731 @@
+{
+  "wstep": [
+    "Które rezydencje dzisiejszego Lubuskiego leżały w granicach Wielkiego Księstwa Poznańskiego? Punktem wyjścia jest sześć powiatów, które mają wspólną granicę z obecnym województwem wielkopolskim. O włączeniu konkretnej siedziby decyduje jednak położenie miejsca w latach czterdziestych XIX wieku. Sama budowla mogła powstać także później.",
+    "Przebieg dzisiejszej granicy sprawdziłem w Państwowym Rejestrze Granic. Dawny zasięg porównałem z mapami z epoki i cyfrową rekonstrukcją HistoGIS. Na odcinkach spornych sprawdzałem miejscowości w wykazach administracyjnych i archiwalnych. W tabeli nazwy z odsyłaczami prowadzą do kart na Szlaku."
+  ],
+  "powiaty": [
+    {
+      "slug": "miedzyrzecki",
+      "nazwa": "Powiat międzyrzecki",
+      "uwagi": [
+        "Dzisiejszą granicę z województwem wielkopolskim mają tu gminy Pszczew, Trzciel, Przytoczna i Skwierzyna. Dawne granice prowadzą również do Międzyrzecza i Bledzewa. Osiecko i Nowa Wieś znalazły się w wykazach ówczesnego powiatu międzychodzkiego.",
+        "Na zachodnim obrzeżu dzisiejszej gminy Bledzew Templewo należało do Nowej Marchii. Po stronie brandenburskiej znajdowało się także Murzynowo w dzisiejszej gminie Skwierzyna."
+      ],
+      "rezydencje": [
+        {
+          "slug": "bobowicko",
+          "gmina": "Międzyrzecz",
+          "nazwa": "Bobowicko — pałac",
+          "rodzaj": "Pałac",
+          "stan": "Zachowany pałac. Częścią założenia jest oficyna zwana Starym Dworkiem.",
+          "url": "https://dipp.info.pl/baza-dipp/lubuskie/powiat-miedzyrzecki/gmina-miedzyrzecz/palac-bobowicko"
+        },
+        {
+          "slug": "bukowiec-miedzyrzecz-palac",
+          "gmina": "Międzyrzecz",
+          "nazwa": "Bukowiec — pałac",
+          "rodzaj": "Pałac",
+          "stan": "Utracony, zachowany park.",
+          "url": "https://ziemialubuska.pl/pl/lokalnie/powiaty-i-gminy/powiat-miedzyrzecki/miedzyrzecz-gmina/bukowiec"
+        },
+        {
+          "slug": "chociszewo-trzciel",
+          "gmina": "Trzciel",
+          "nazwa": "Chociszewo — pałac",
+          "rodzaj": "Pałac",
+          "stan": "Potwierdzony budynek przy drodze i fotografia w galerii gminy.",
+          "url": "https://zamkilubuskie.pl/chociszewokutschkau/"
+        },
+        {
+          "slug": "chycina",
+          "gmina": "Bledzew",
+          "nazwa": "Chycina — dwór",
+          "rodzaj": "Dwór",
+          "stan": "Rezydencja utracona. Fotografie z 2011 r. opisane jako relikt przez autora.",
+          "url": "https://g.ekspert.infor.pl/p/_dane/akty_pdf/U71/2015/137/1388.pdf#page=25"
+        },
+        {
+          "gmina": "Skwierzyna",
+          "nazwa": "Dwór w Ociosnej pod Skwierzyną",
+          "rodzaj": "Dwór",
+          "stan": "Siedziba opisana w źródłach",
+          "url": "https://zamkilubuskie.pl/ociosna-obramuhle/",
+          "slug": "ociosna-skwierzyna-dwor"
+        },
+        {
+          "slug": "folwark-jezierny-wyszanowo",
+          "gmina": "Międzyrzecz",
+          "nazwa": "Folwark Jezierny (Kruschel) — dwór",
+          "rodzaj": "Dwór",
+          "stan": "Odrębny dom w dobrach von Gersdorffów nad Jeziorem Bukowieckim. Folwark z dworem spłonął pod koniec XIX w.",
+          "url": "https://marcelitureczek.pl/static/upload/store/wyszanowo_tureczek_ksiazka_b5_2015_druk.pdf#page=137"
+        },
+        {
+          "slug": "goraj-przytoczna-dwor",
+          "gmina": "Przytoczna",
+          "nazwa": "Goraj — pałac",
+          "rodzaj": "Pałac",
+          "stan": "Pałac spalony w 1945 roku. Ocalały park i zabudowania folwarczne.",
+          "url": "https://spirits.com.pl/stara-gorzelnia-i-folwark-w-goraju/"
+        },
+        {
+          "slug": "gorunsko",
+          "gmina": "Bledzew",
+          "nazwa": "Goruńsko — zespół pałacowy",
+          "rodzaj": "Pałac",
+          "stan": "Pałac utracony, zachowały się fragmenty folwarku i parku.",
+          "url": "https://g.ekspert.infor.pl/p/_dane/akty_pdf/U71/2015/137/1388.pdf#page=64"
+        },
+        {
+          "slug": "gorzyca-miedzyrzecz-dwor",
+          "gmina": "Międzyrzecz",
+          "nazwa": "Gorzyca — dwór",
+          "rodzaj": "Dwór",
+          "stan": "Utracony, fotografia archiwalna.",
+          "url": "https://lwkz.pl/wp-content/uploads/2023/12/ba0e0242d5f8c757d2835e37b0d50ce9779640fe.pdf#page=137"
+        },
+        {
+          "slug": "kalsko-miedzyrzecz",
+          "gmina": "Międzyrzecz",
+          "nazwa": "Kalsko — dwór",
+          "rodzaj": "Dwór",
+          "stan": "Zachowany, karta zielona z 1959 r. z fotografią 1967.",
+          "url": "https://zabytek.pl/pl/obiekty/g-232942/dokumenty/PL.1.9.ZIPOZ.NID_N_08_EN.246247/2"
+        },
+        {
+          "slug": "krasne-dlusko-palac",
+          "gmina": "Przytoczna",
+          "nazwa": "Krasne Dłusko — pałac",
+          "rodzaj": "Pałac",
+          "stan": "Zachowany nad Wartą. Przed pałacem istniał barokowy dwór.",
+          "url": "https://mpzp.igeomap.pl/doc/miedzyrzec/przytoczna/000_ZM1.pdf#page=92"
+        },
+        {
+          "slug": "krobielewko",
+          "gmina": "Skwierzyna",
+          "nazwa": "Krobielewko — dwór",
+          "rodzaj": "Dwór",
+          "stan": "Dwór z końca XIX wieku poświadczony w ewidencji gminnej.",
+          "url": "https://www.skwierzyna.pl/sites/default/files/pliki/pages/import/folder_projektu.pdf#page=10"
+        },
+        {
+          "slug": "kursko",
+          "gmina": "Międzyrzecz",
+          "nazwa": "Kursko — pałac",
+          "rodzaj": "Pałac",
+          "stan": "Zachowany.",
+          "url": "https://zabytek.pl/pl/obiekty/kursko-palac"
+        },
+        {
+          "gmina": "Przytoczna",
+          "nazwa": "Lubikowo — dwór",
+          "rodzaj": "Dwór",
+          "stan": "Zachowany po przekształceniach.",
+          "url": "https://przytoczna.archiwum.bip.net.pl/?action=save&bar_id=6465&id=12987&p=document#page=46",
+          "slug": "lubikowo-dwor"
+        },
+        {
+          "slug": "lagowiec-palac",
+          "gmina": "Trzciel",
+          "nazwa": "Łagowiec — pałac",
+          "rodzaj": "Pałac",
+          "stan": "Utracony pałac XIX-wieczny. Zachował się park. Rejestrowy wpis „dworek” nr 793 dotyczy nieistniejącego czworaka.",
+          "url": "https://bip.trzciel.pl/system/obj/1591_zm_strategi_uch84_2015.pdf#page=34"
+        },
+        {
+          "slug": "miedzyrzecz-dwor-starostow",
+          "gmina": "Międzyrzecz",
+          "nazwa": "Międzyrzecz — dwór starostów",
+          "rodzaj": "Dwór",
+          "stan": "Zachowany, w Muzeum Ziemi Międzyrzeckiej.",
+          "url": "https://eli.gov.pl/api/acts/DU/2024/1677/text.html"
+        },
+        {
+          "slug": "miedzyrzecz-zamek",
+          "gmina": "Międzyrzecz",
+          "nazwa": "Międzyrzecz — zamek",
+          "rodzaj": "Zamek",
+          "stan": "Zachowany w ruinie.",
+          "url": "https://eli.gov.pl/api/acts/DU/2024/1677/text.html"
+        },
+        {
+          "gmina": "Przytoczna",
+          "nazwa": "Nowa Niedrzwica — pałac",
+          "rodzaj": "Pałac",
+          "stan": "Zachowany dom dawnego majątku rycerskiego.",
+          "url": "https://zabytek.pl/pl/obiekty/zespol-palacowo-folwarcz-790972",
+          "slug": "nowa-niedrzwica-palac"
+        },
+        {
+          "slug": "nowa-wies-bledzew",
+          "gmina": "Bledzew",
+          "nazwa": "Nowa Wieś — pałac",
+          "rodzaj": "Pałac",
+          "stan": "Zachowany, zespół wpisany do NID.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/LBS-rej_13.08.2026.pdf#page=24"
+        },
+        {
+          "gmina": "Przytoczna",
+          "nazwa": "Nowiny — dwór",
+          "rodzaj": "Dwór",
+          "stan": "Osobny dom w dawnych dobrach Goraja.",
+          "url": "https://przytoczna.pl/files/file/spotkania_z_historia.pdf#page=32",
+          "slug": "nowiny-przytoczna-dwor"
+        },
+        {
+          "gmina": "Skwierzyna",
+          "nazwa": "Nowy Dwór — pałac pod Skwierzyną",
+          "rodzaj": "Pałac",
+          "stan": "Pozostały ruiny i historyczne otoczenie.",
+          "url": "https://www.treskowpage.com/03_orte/03_orte_skwierz.html",
+          "slug": "nowy-dwor-skwierzyna-palac"
+        },
+        {
+          "slug": "osiecko-bledzew",
+          "gmina": "Bledzew",
+          "nazwa": "Osiecko — pałac",
+          "rodzaj": "Pałac",
+          "stan": "Zachowany, w rejestrze NID.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/LBS-rej_13.08.2026.pdf#page=24"
+        },
+        {
+          "gmina": "Skwierzyna",
+          "nazwa": "Pałac Hohenzollernów w Świniarach",
+          "rodzaj": "Pałac",
+          "stan": "Siedziba opisana w źródłach",
+          "url": "https://www.bip.archiwum-skwierzyna.samorzady.pl/gfx/skwierzyna/files/uchwaly_i_zalaczniki/sesja_17/Zalacznik_Nr_1_do_uchwaly_XVII-148-08.pdf#page=7",
+          "slug": "swiniary-skwierzyna-palac"
+        },
+        {
+          "slug": "panowice-dwor",
+          "gmina": "Trzciel",
+          "nazwa": "Panowice — pałac",
+          "rodzaj": "Dwór",
+          "stan": "Potwierdzony pałac z ośmioboczną wieżą w dawnym okręgu dworskim Panwitz.",
+          "url": "https://ziemialubuska.pl/pl/lokalnie/powiaty-i-gminy/powiat-miedzyrzecki/trzciel-gmina/panowice"
+        },
+        {
+          "slug": "pieski-palac",
+          "gmina": "Międzyrzecz",
+          "nazwa": "Pieski — pałac",
+          "rodzaj": "Pałac",
+          "stan": "Pałac utracony, zachowały się park i część folwarku.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/LBS-rej_13.08.2026.pdf#page=34"
+        },
+        {
+          "slug": "policko-pszczew-dwor",
+          "gmina": "Pszczew",
+          "nazwa": "Policko — dwór",
+          "rodzaj": "Dwór",
+          "stan": "Utracony budynek, zachowany park i folwark.",
+          "url": "https://pszczew.pl/solectwo-policko.html"
+        },
+        {
+          "gmina": "Bledzew",
+          "nazwa": "Popowo — dwór nr 32",
+          "rodzaj": "Dwór",
+          "stan": "Zachowany, ujęty w ewidencji gminy.",
+          "url": "https://mpzp.igeomap.pl/doc/miedzyrzec/bledzew/000.pdf#page=31",
+          "slug": "popowo-bledzew-dwor"
+        },
+        {
+          "slug": "przytoczna-palac",
+          "gmina": "Przytoczna",
+          "nazwa": "Przytoczna — pałac",
+          "rodzaj": "Pałac",
+          "stan": "Zachowany.",
+          "url": "https://przytoczna.pl/przytoczna.html"
+        },
+        {
+          "slug": "pszczew-dwor",
+          "gmina": "Pszczew",
+          "nazwa": "Pszczew — dwór biskupi",
+          "rodzaj": "Dwór",
+          "stan": "Zachowany dawny dwór biskupi z parkiem.",
+          "url": "https://www.powiat-miedzyrzecki.pl/system/pobierz.php?id=2071&plik=2024.03.25_sprawozdanie_opieka_nad_zabytkami_2024.pdf&stats=1#page=25"
+        },
+        {
+          "gmina": "Przytoczna",
+          "nazwa": "Rokitno — dwór nr 52",
+          "rodzaj": "Dwór",
+          "stan": "Zachowany, użytkowany mieszkalnie.",
+          "url": "https://www.inforlex.pl/download/akty_pdf%2CU71%2C2025%2C293%2C2404.pdf#page=74",
+          "slug": "rokitno-przytoczna-dwor"
+        },
+        {
+          "slug": "stary-dworek-bledzew",
+          "gmina": "Bledzew",
+          "nazwa": "Stary Dworek — dwór opatów",
+          "rodzaj": "Dwór",
+          "stan": "Zachowany jako ruina.",
+          "url": "https://zabytek.pl/pl/obiekty/stary-dworek-dwor"
+        },
+        {
+          "slug": "stary-dwor-trzciel",
+          "gmina": "Trzciel",
+          "nazwa": "Stary Dwór — dwór",
+          "rodzaj": "Dwór",
+          "stan": "Zachowany w parku. Inny obiekt niż Stary Dworek w gm. Bledzew.",
+          "url": "https://ziemialubuska.pl/pl/lokalnie/powiaty-i-gminy/powiat-miedzyrzecki/trzciel-gmina/stary-dwor"
+        },
+        {
+          "slug": "strychy-dwor",
+          "gmina": "Przytoczna",
+          "nazwa": "Strychy — dwór",
+          "rodzaj": "Dwór",
+          "stan": "Dom z 1827 roku nie zachował się. Znany z fotografii archiwalnej.",
+          "url": "https://mpzp.igeomap.pl/doc/miedzyrzec/przytoczna/000_ZM1.pdf#page=92"
+        },
+        {
+          "slug": "trzciel-palac-fischerow",
+          "gmina": "Trzciel",
+          "nazwa": "Trzciel — pałac Fischerów von Mollard",
+          "rodzaj": "Pałac",
+          "stan": "Utracony, znana pocztówka z lat 20. XX w.",
+          "url": "https://zbioryspoleczne.pl/dokumenty/PL_2138_006_0002_0074"
+        },
+        {
+          "gmina": "Trzciel",
+          "nazwa": "Trzciel — zamek w Świdwowcu",
+          "rodzaj": "Zamek",
+          "stan": "Archeologiczne relikty siedziby nad Obrą.",
+          "url": "https://www.slownik.ihpan.edu.pl/search.php?id=29421",
+          "slug": "trzciel-zamek"
+        },
+        {
+          "slug": "wiejce",
+          "gmina": "Skwierzyna",
+          "nazwa": "Wiejce — pałac",
+          "rodzaj": "Pałac",
+          "stan": "Zachowany.",
+          "url": "https://www.academia.edu/60829537/Waitze_Wiejce_Zamki_i_ogrody_nowej_Marchii_Schl%C3%B6sser_und_G%C3%A4rten_der_Neumark"
+        },
+        {
+          "slug": "wierzbno-przytoczna",
+          "gmina": "Przytoczna",
+          "nazwa": "Wierzbno — dwór",
+          "rodzaj": "Dwór",
+          "stan": "Zachowany zespół.",
+          "url": "https://ziemialubuska.pl/pl/co-zwiedzac/historia/palace/dwor-w-wierzbnie"
+        },
+        {
+          "slug": "wojciechowek",
+          "gmina": "Międzyrzecz",
+          "nazwa": "Wojciechówek — dwór",
+          "rodzaj": "Dwór",
+          "stan": "Opisany w gminnej ewidencji. Stan zachowania do ustalenia.",
+          "url": "https://bip.miedzyrzecz.pl/system/obj/10684_Aneks_do_GPOZ.pdf"
+        },
+        {
+          "slug": "wyszanowo",
+          "gmina": "Międzyrzecz",
+          "nazwa": "Wyszanowo — dwór",
+          "rodzaj": "Dwór",
+          "stan": "Zachowany, nr 67 (dawniej 64). Pocztówka z 1916 r. i fotografia z 2015 r. w monografii Marcelego Tureczka s. 135.",
+          "url": "https://marcelitureczek.pl/static/upload/store/wyszanowo_tureczek_ksiazka_b5_2015_druk.pdf#page=135"
+        },
+        {
+          "slug": "zemsko",
+          "gmina": "Bledzew",
+          "nazwa": "Zemsko — dwór",
+          "rodzaj": "Dwór",
+          "stan": "Utracony. XVIII stulecie, drewno. Osobny od dworu w Starym Dworku.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/LBS-rej_13.08.2026.pdf#page=25"
+        }
+      ]
+    },
+    {
+      "slug": "nowosolski",
+      "nazwa": "Powiat nowosolski",
+      "uwagi": [
+        "Gmina Kolsko graniczy z gminą Wolsztyn. Dzisiejsze Uście należy odczytywać razem z dawnymi osadami Alt i Neu Tepperbuden, które źródła przypisują do dóbr Jaromierz w powiecie babimojskim. W dostępnych opisach osad brak poświadczonej samodzielnej rezydencji.",
+        "Pałace w Kolsku i Konotopie znajdują się na obszarze należącym w przyjętym okresie do Śląska."
+      ],
+      "rezydencje": []
+    },
+    {
+      "slug": "strzelecko-drezdenecki",
+      "nazwa": "Powiat strzelecko-drezdenecki",
+      "uwagi": [
+        "Drezdenko i Dobiegniew sąsiadują dziś z Wielkopolską. Odczyt mapy z 1843 roku, przekazy o miejscowościach oraz ewidencja nazw nie potwierdziły tu rezydencji z obszaru Księstwa. Niewielkie przecięcia widoczne na modelu historycznej granicy przypadają głównie na doliny rzeczne i obrzeża.",
+        "Pałac w Drezdenku, wzgórze zamkowe po zachodniej stronie Drawy w Starym Osiecznie i mieszkalna siedziba Sydowów w Głusku znalazły się po stronie brandenburskiej."
+      ],
+      "rezydencje": []
+    },
+    {
+      "slug": "swiebodzinski",
+      "nazwa": "Powiat świebodziński",
+      "uwagi": [
+        "Dzisiejszy styk to gmina Zbąszynek. W granicach działały także majątki na terenie obecnej gminy Szczaniec i gminy Świebodzin. Gościkowo dokumentuje przynależność dawnego Paradyża, a Brudzewo i Kosieczyn dzieje dworów powiatu międzyrzeckiego.",
+        "Świebodzin, Szczaniec, Kolesin, Dąbrówka Mała i Myszęcin znajdują się poza przyjętym obszarem historycznym."
+      ],
+      "rezydencje": [
+        {
+          "gmina": "Zbąszynek",
+          "nazwa": "Bronikowo — dwór folwarku Chlastawy",
+          "rodzaj": "Dwór",
+          "stan": "Poświadczony w źródłach gminnych. Znane miejsce dawnego folwarku.",
+          "url": "https://zamkilubuskie.pl/bronikowo-neu-bentschen/",
+          "slug": "bronikowo-zbaszynek"
+        },
+        {
+          "gmina": "Szczaniec",
+          "nazwa": "Brudzewo — dwór",
+          "rodzaj": "Dwór",
+          "stan": "Rozebrany po 1945 roku. Pozostały ślady parku.",
+          "url": "https://zamkilubuskie.pl/brudzewobrausendorf/",
+          "slug": "brudzewo-szczaniec"
+        },
+        {
+          "gmina": "Zbąszynek",
+          "nazwa": "Chlastawa — dwór",
+          "rodzaj": "Dwór",
+          "stan": "Willa majątkowa udokumentowana pocztówką.",
+          "url": "https://bip.zbaszynek.pl/system/obj/3476_zalacznik_strategia.pdf#page=44",
+          "slug": "chlastawa"
+        },
+        {
+          "gmina": "Zbąszynek",
+          "nazwa": "Dąbrówka Wielkopolska — pałac",
+          "rodzaj": "Pałac",
+          "stan": "Zachowany.",
+          "url": "https://zabytek.pl/pl/obiekty/g-232808",
+          "slug": "dabrowka-wielkopolska"
+        },
+        {
+          "gmina": "Świebodzin",
+          "nazwa": "Gościkowo — pałac",
+          "rodzaj": "Pałac",
+          "stan": "Zachowany. Po wojnie służył jako szkoła.",
+          "url": "https://mpzp.igeomap.pl/doc/swiebodzin/swiebodzin/000.pdf#page=63",
+          "slug": "goscikowo-palac"
+        },
+        {
+          "gmina": "Zbąszynek",
+          "nazwa": "Kosieczyn — dwór Lossowów",
+          "rodzaj": "Dwór",
+          "stan": "Zachowany, starszy dom późnobarokowy.",
+          "url": "https://bip.zbaszynek.pl/system/obj/2748_PLAN_ODNOWY_MIEJSCOWOLsCI_Kosieczyn.pdf#page=19",
+          "slug": "kosieczyn-dwor"
+        },
+        {
+          "gmina": "Zbąszynek",
+          "nazwa": "Kosieczyn — pałac Zakrzewskich",
+          "rodzaj": "Pałac",
+          "stan": "Zachowany, młodsza rezydencja neogotycka.",
+          "url": "https://bip.zbaszynek.pl/system/obj/2748_PLAN_ODNOWY_MIEJSCOWOLsCI_Kosieczyn.pdf#page=19",
+          "slug": "kosieczyn-palac"
+        },
+        {
+          "gmina": "Zbąszynek",
+          "nazwa": "Kręcko — dwór nr 41",
+          "rodzaj": "Dwór",
+          "stan": "Zachowany. Służył też jako oficyna pałacu.",
+          "url": "https://zabytek.pl/pl/obiekty/g-242605/dokumenty/PL.1.9.ZIPOZ.NID_N_08_EN.252278/14",
+          "slug": "krecko-dwor"
+        },
+        {
+          "gmina": "Zbąszynek",
+          "nazwa": "Kręcko — pałac von Tiedemannów",
+          "rodzaj": "Pałac",
+          "stan": "Zniszczony w 1945 roku.",
+          "url": "https://zamkilubuskie.pl/kreckokranz/",
+          "slug": "krecko-palac"
+        }
+      ]
+    },
+    {
+      "slug": "wschowski",
+      "nazwa": "Powiat wschowski",
+      "uwagi": [
+        "Wspólną granicę z Wielkopolską mają gminy Wschowa i Sława. Do zestawienia weszły także potwierdzone rezydencje z gminy Szlichtyngowa. We Wschowie osobno występują zamek starościński, siedziba królewska Sasów i późniejsza miejska rezydencja Gerbera i Turny.",
+        "Samo miasto Sława należało do Śląska. Część dzisiejszej gminy leżała po stronie poznańskiej, w tym Ciosaniec i Łupice. W Ciosańcu są ślady folwarku. Osobny dwór wymaga dalszego udokumentowania."
+      ],
+      "rezydencje": [
+        {
+          "slug": "debowa-leka-wschowa",
+          "gmina": "Wschowa",
+          "nazwa": "Dębowa Łęka — Pałac Brodowskich",
+          "rodzaj": "Pałac",
+          "stan": "zachowany",
+          "url": "https://dipp.info.pl/baza-dipp/lubuskie/powiat-wschowski"
+        },
+        {
+          "slug": "dryzyna-dwor",
+          "gmina": "Szlichtyngowa",
+          "nazwa": "Dryżyna — Dwór Gurowskich",
+          "rodzaj": "Dwór",
+          "stan": "rozebrany, stanowisko 16",
+          "url": "https://zamkilubuskie.pl/dryzynaattendorf/"
+        },
+        {
+          "slug": "gorczyna-palac",
+          "gmina": "Szlichtyngowa",
+          "nazwa": "Górczyna — Dawny pałac Schlichtingów",
+          "rodzaj": "Pałac",
+          "stan": "stanowisko 27, XVII w., GEZ",
+          "url": "https://www.bip.szlichtyngowa.pl/index.php/gminna-ewidencja-zabytkow/wykaz-zabytkow-ujetych-w-gez"
+        },
+        {
+          "slug": "gorczyna-dwor",
+          "gmina": "Szlichtyngowa",
+          "nazwa": "Górczyna — Dwór folwarczny",
+          "rodzaj": "Dwór",
+          "stan": "GEZ, XVIII–XIX/XX w., stanowisko 25",
+          "url": "https://www.bip.szlichtyngowa.pl/index.php/gminna-ewidencja-zabytkow/wykaz-zabytkow-ujetych-w-gez"
+        },
+        {
+          "slug": "jedrzychowice-szlichtyngowa-dwor",
+          "gmina": "Szlichtyngowa",
+          "nazwa": "Jędrzychowice — Dwór nr 29",
+          "rodzaj": "Dwór",
+          "stan": "zachowany, rej. 1006/A",
+          "url": "https://nid.pl/wp-content/uploads/2026/06/LBS-rej_21.05.2026.pdf#page=93"
+        },
+        {
+          "slug": "jedrzychowice-szlichtyngowa-palac",
+          "gmina": "Szlichtyngowa",
+          "nazwa": "Jędrzychowice — Pałac Mielęckich",
+          "rodzaj": "Pałac",
+          "stan": "zachowany, rej. 244 i 605",
+          "url": "https://nid.pl/wp-content/uploads/2026/06/LBS-rej_21.05.2026.pdf#page=92"
+        },
+        {
+          "slug": "konradowo-wschowa",
+          "gmina": "Wschowa",
+          "nazwa": "Konradowo — Pałac na posesji nr 1",
+          "rodzaj": "Pałac",
+          "stan": "zachowany, rej. 995/A",
+          "url": "https://zabytek.pl/pl/obiekty/g-279768"
+        },
+        {
+          "slug": "lgin-wschowa",
+          "gmina": "Wschowa",
+          "nazwa": "Lgiń — Dwór Kęszyckich",
+          "rodzaj": "Dwór",
+          "stan": "zachowany, rej. L-191/A",
+          "url": "https://zabytek.pl/pl/obiekty/lgin-zespol-dworski-z-reliktem-parku"
+        },
+        {
+          "slug": "lysiny-folwark-i",
+          "gmina": "Wschowa",
+          "nazwa": "Łysiny — Dwór folwarku I",
+          "rodzaj": "Dwór",
+          "stan": "GEZ poz. 287",
+          "url": "https://wschowa.e-mapa.net/legislacja/dokument/37099/Uzasadnienie%2BPOG%2BWschowa%2B%2817.02.2026%29.pdf#page=45"
+        },
+        {
+          "slug": "lysiny-folwark-ii",
+          "gmina": "Wschowa",
+          "nazwa": "Łysiny — Pałac/dwór folwarku II",
+          "rodzaj": "Dwór",
+          "stan": "GEZ poz. 277",
+          "url": "https://wschowa.e-mapa.net/legislacja/dokument/37099/Uzasadnienie%2BPOG%2BWschowa%2B%2817.02.2026%29.pdf#page=45"
+        },
+        {
+          "slug": "osowa-sien-wschowa-dwor-dolny",
+          "gmina": "Wschowa",
+          "nazwa": "Osowa Sień Dolna — Dwór Mielęckich",
+          "rodzaj": "Dwór",
+          "stan": "zachowany, rej. 605",
+          "url": "https://wschowa.info/storehouse/2017/02/Powiat-Wschowski.pdf#page=26"
+        },
+        {
+          "slug": "osowa-sien-wschowa-palac",
+          "gmina": "Wschowa",
+          "nazwa": "Osowa Sień Górna — Pałac von Seherr-Thoss",
+          "rodzaj": "Pałac",
+          "stan": "zachowany, rej. L-182/A",
+          "url": "https://wschowa.info/storehouse/2017/02/Powiat-Wschowski.pdf#page=25"
+        },
+        {
+          "slug": "osowa-sien-wschowa-dwor-srodkowy",
+          "gmina": "Wschowa",
+          "nazwa": "Osowa Sień Środkowa — Dwór Mielęckich",
+          "rodzaj": "Dwór",
+          "stan": "zachowany, rej. 604",
+          "url": "https://wschowa.info/storehouse/2017/02/Powiat-Wschowski.pdf#page=26"
+        },
+        {
+          "slug": "przyczyna-gorna-palac-1",
+          "gmina": "Wschowa",
+          "nazwa": "Przyczyna Górna — Pałac nr 1",
+          "rodzaj": "Pałac",
+          "stan": "zachowany, rej. 996/A",
+          "url": "https://nid.pl/wp-content/uploads/2026/06/LBS-rej_21.05.2026.pdf#page=95"
+        },
+        {
+          "slug": "przyczyna-gorna-palac-67",
+          "gmina": "Wschowa",
+          "nazwa": "Przyczyna Górna — Pałac nr 67",
+          "rodzaj": "Pałac",
+          "stan": "zachowany, rej. 1005/A",
+          "url": "https://zabytek.pl/pl/obiekty/przyczyna-gorna-palac-%28nr-67%29"
+        },
+        {
+          "slug": "siedlnica-75",
+          "gmina": "Wschowa",
+          "nazwa": "Siedlnica — Dwór z fosą nr 75",
+          "rodzaj": "Dwór",
+          "stan": "zachowany, rej. 994/A",
+          "url": "https://nid.pl/wp-content/uploads/2026/06/LBS-rej_21.05.2026.pdf#page=95"
+        },
+        {
+          "slug": "siedlnica-palac-38",
+          "gmina": "Wschowa",
+          "nazwa": "Siedlnica — Pałac nr 38",
+          "rodzaj": "Pałac",
+          "stan": "w ruinie, GEZ poz. 530",
+          "url": "https://wschowa.e-mapa.net/legislacja/dokument/37099/Uzasadnienie%2BPOG%2BWschowa%2B%2817.02.2026%29.pdf#page=50"
+        },
+        {
+          "slug": "stare-drzewce-palac",
+          "gmina": "Szlichtyngowa",
+          "nazwa": "Stare Drzewce — Dawny pałac w Drzewcach Dolnych, stanowisko 11",
+          "rodzaj": "Pałac",
+          "stan": "miejsce po XIX-w. pałacu, GEZ",
+          "url": "https://www.bip.szlichtyngowa.pl/index.php/gminna-ewidencja-zabytkow/wykaz-zabytkow-ujetych-w-gez"
+        },
+        {
+          "slug": "stare-drzewce-dwor",
+          "gmina": "Szlichtyngowa",
+          "nazwa": "Stare Drzewce — Dwór w dawnych Drzewcach Górnych",
+          "rodzaj": "Dwór",
+          "stan": "zachowany, rej. 614/A",
+          "url": "https://nid.pl/wp-content/uploads/2026/06/LBS-rej_21.05.2026.pdf#page=93"
+        },
+        {
+          "slug": "tylewice-wschowa",
+          "gmina": "Wschowa",
+          "nazwa": "Tylewice — Dwór folwarczny",
+          "rodzaj": "Dwór",
+          "stan": "zachowany, rej. 1538/A",
+          "url": "https://bip.gminawschowa.pl/system/obj/3167_zalA-C_wykaz_zabytkow_i_stanowisk_archeologicznych_03_do_Uchwaly_XXII_208_2020.pdf#page=18"
+        },
+        {
+          "slug": "tylewice-grodek",
+          "gmina": "Wschowa",
+          "nazwa": "Tylewice — Średniowieczna siedziba obronna, stanowisko 1",
+          "rodzaj": "Zamek",
+          "stan": "grodzisko, przebadane w 2020 r.",
+          "url": "https://lwkz.pl/wp-content/uploads/2023/12/7983d7b1e119079ac3fa5af393a9bb0ba11ee3f4.pdf#page=122"
+        },
+        {
+          "gmina": "Wschowa",
+          "nazwa": "Wschowa — dawna siedziba Turnów",
+          "rodzaj": "Pałac",
+          "stan": "Na jej miejscu stoi gmach dawnego Sądu Ziemskiego.",
+          "url": "https://zabytek.pl/pl/obiekty/g-251831",
+          "slug": "wschowa-palac-gerbera-turno"
+        },
+        {
+          "slug": "wschowa-rezydencja-sasow",
+          "gmina": "Wschowa",
+          "nazwa": "Wschowa — Rezydencja królewska Sasów przy Rynku",
+          "rodzaj": "Pałac",
+          "stan": "udokumentowana funkcja królewska w kamienicach zach. pierzei",
+          "url": "https://bip.gminawschowa.pl/system/obj/743_RAPORT_O_STANIE_GMINY_za_2018.pdf#page=5"
+        },
+        {
+          "slug": "wschowa-zamek-staroscinski",
+          "gmina": "Wschowa",
+          "nazwa": "Wschowa — Zamek starościński",
+          "rodzaj": "Zamek",
+          "stan": "relikty, zabudowa XIX-wieczna, rej. 606/A",
+          "url": "https://ambasador.wschowa.pl/page/zabytki"
+        },
+        {
+          "slug": "wygnanczyce-dwor",
+          "gmina": "Wschowa",
+          "nazwa": "Wygnańczyce — Dwór, stanowisko 21",
+          "rodzaj": "Dwór",
+          "stan": "teren dawnej rezydencji, NID",
+          "url": "https://zabytek.pl/pl/obiekty/dwor-599903"
+        },
+        {
+          "slug": "zamyslow-szlichtyngowa",
+          "gmina": "Szlichtyngowa",
+          "nazwa": "Zamysłów — Pałac po dawnych dobrach klarysek",
+          "rodzaj": "Pałac",
+          "stan": "zachowany, rej. 619",
+          "url": "https://zabytek.pl/pl/obiekty/g-270440"
+        }
+      ]
+    },
+    {
+      "slug": "zielonogorski",
+      "nazwa": "Powiat zielonogórski",
+      "uwagi": [
+        "Dzisiejszy styk z Wielkopolską tworzą gminy Babimost i Kargowa. Karty opisują dwa różne miejsca w Babimoście, zamek starościński i późniejszy pałac letni Augusthöhe, oraz rezydencje w Kargowej i w Wojnowie."
+      ],
+      "rezydencje": [
+        {
+          "gmina": "Babimost",
+          "nazwa": "Babimost — pałac letni Augusthöhe",
+          "rodzaj": "Pałac",
+          "stan": "Utracony. Znany z pocztówek i litografii.",
+          "url": "https://zamkilubuskie.pl/babimostbomst/",
+          "slug": "babimost-palac-augusthohe"
+        },
+        {
+          "gmina": "Babimost",
+          "nazwa": "Babimost — zamek starostów",
+          "rodzaj": "Zamek",
+          "stan": "Dawna siedziba, znana lokalizacja późniejszego folwarku.",
+          "url": "https://rcin.org.pl/ihpan/Content/108629/PDF/WA303_134206_III.726-4-2-cz2_Wielkopolska-kom.pdf#page=224",
+          "slug": "babimost-zamek"
+        },
+        {
+          "gmina": "Kargowa",
+          "nazwa": "Kargowa — pałac Unrugów",
+          "rodzaj": "Pałac",
+          "stan": "Zachowany. Z miejscem wiąże się też rezydencja Augusta II.",
+          "url": "https://kargowa.pl/wp-content/uploads/2021/12/Kargowa_poprawiony_19_03.pdf#page=197",
+          "slug": "kargowa-palac"
+        },
+        {
+          "gmina": "Kargowa",
+          "nazwa": "Wojnowo — pałac",
+          "rodzaj": "Pałac",
+          "stan": "Zachowany. Zaadaptowany na potrzeby szpitala.",
+          "url": "https://zabytek.pl/pl/obiekty/g-270363",
+          "slug": "wojnowo-kargowa"
+        }
+      ]
+    }
+  ],
+  "zrodla": [
+    [
+      "Państwowy Rejestr Granic, Główny Urząd Geodezji i Kartografii",
+      "https://www.geoportal.gov.pl/pl/dane/panstwowy-rejestr-granic-prg/"
+    ],
+    [
+      "HistoGIS, Posen 1815–1870, rekonstrukcja dla około 1850 roku",
+      "https://histogis.acdh.oeaw.ac.at/shapes/shape/detail/12572"
+    ],
+    [
+      "Andrzej Słowaczyński, Karta Wielkiego Księztwa Poznańskiego, ok. 1844, PAN Biblioteka Kórnicka",
+      "https://www.wbc.poznan.pl/publication/24139/edition/39634/karta-wielkiego-ksieztwa-poznanskiego?language=pl"
+    ],
+    [
+      "Wielkie Księstwo Poznańskie na mapach, Cyfrowe Repozytorium Lokalne CYRYL",
+      "https://cyryl.poznan.pl/kolekcja/wielkie-ksiestwo-poznanskie-mapy-ze-zb-ptpn/"
+    ],
+    [
+      "Ludwik Plater, Opisanie historyczno-statystyczne Wielkiego Księztwa Poznańskiego, Lipsk 1846",
+      "https://www.wbc.poznan.pl/publication/1894"
+    ],
+    [
+      "Narodowy Instytut Dziedzictwa, wykaz rejestrowy dla województwa lubuskiego",
+      "https://nid.pl/wp-content/uploads/2026/06/LBS-rej_21.05.2026.pdf"
+    ],
+    [
+      "Dawny wykaz topograficzny, Ujście Górne i Dolne, poz. 380–381",
+      "https://sbc.org.pl/Content/587876/PDF/Ea21_05-0000-00-0001.pdf#page=19"
+    ],
+    [
+      "Gmina Kolsko, uzasadnienie planu ogólnego, współczesna granica z gminą Wolsztyn",
+      "https://www.gminakolsko.com.pl/Common/pobierzPlik/id/711/module_short/news/obj_id/571/culture/pl/version/pub.html#page=6"
+    ]
+  ]
+}

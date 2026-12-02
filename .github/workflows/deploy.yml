@@ -1,0 +1,54 @@
+name: Deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+# Potrzebne do publikacji podglądu na GitHub Pages (gałąź gh-pages).
+permissions:
+  contents: write
+
+concurrency:
+  group: deploy
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      # Wysyłka na serwer działa tylko, gdy ustawiono sekret FTP_SERVER.
+      # Bez niego workflow publikuje tylko podgląd na GitHub Pages.
+      FTP_SERVER: ${{ secrets.FTP_SERVER }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # Generuje strony HTML w dist/ z rezydencje.json, lubuskie.json i ziemie-ksiestwa.json.
+      # Skrypt korzysta tylko z biblioteki standardowej Pythona.
+      - name: Build
+        run: python build.py
+
+      # Wysyła zbudowaną stronę na serwer (tylko zmienione pliki).
+      # Dane konta FTP: sekrety FTP_SERVER, FTP_USERNAME, FTP_PASSWORD.
+      - name: Wyślij na serwer (FTP)
+        if: env.FTP_SERVER != ''
+        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          local-dir: ./dist/
+          server-dir: ./
+
+      # --- Podgląd na GitHub Pages: https://kosmasprojects.github.io/rezydencje-wielkopolska/ ---
+      # Strona używa ścieżek względnych, więc nie wymaga osobnego buildu pod podścieżkę.
+      - name: Publikacja na GitHub Pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./dist

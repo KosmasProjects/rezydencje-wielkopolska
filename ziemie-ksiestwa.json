@@ -1,0 +1,2864 @@
+{
+  "tytul": "Kujawy, Pałuki i pogranicze Prosny",
+  "skrot": "Ziemie Księstwa",
+  "opis": "Wykaz rezydencji w Wielkim Księstwie Poznańskim poza dzisiejszym województwem wielkopolskim.",
+  "wstep": [
+    "Szukam rezydencji w miejscowościach, które w latach czterdziestych XIX wieku leżały w granicach Wielkiego Księstwa Poznańskiego. Dziś znajdują się w województwach kujawsko-pomorskim, łódzkim lub opolskim. O położeniu decyduje dawna granica, a gminy i powiaty podaję według dzisiejszej geografii.",
+    "Wykaz wskazuje siedziby poświadczone w rejestrach i opracowaniach. Nazwy z odsyłaczem prowadzą do gotowych kart. Każda pozycja ma również odsyłacz do źródła."
+  ],
+  "zrodla": [
+    [
+      "HistoGIS, Posen 1815–1870, rekonstrukcja dla około 1850 roku",
+      "https://histogis.acdh.oeaw.ac.at/shapes/shape/detail/12572"
+    ],
+    [
+      "Karta Wielkiego Księztwa Poznańskiego, ok. 1844, PAN Biblioteka Kórnicka",
+      "https://www.wbc.poznan.pl/publication/24139/edition/39634/karta-wielkiego-ksieztwa-poznanskiego?language=pl"
+    ],
+    [
+      "Państwowy Rejestr Granic, Główny Urząd Geodezji i Kartografii",
+      "https://www.geoportal.gov.pl/pl/dane/panstwowy-rejestr-granic-prg/"
+    ],
+    [
+      "Narodowy Instytut Dziedzictwa, wykaz rejestrowy dla województwa kujawsko-pomorskiego",
+      "https://nid.pl/wp-content/uploads/2026/06/KUJ-rej_21.05.2026.pdf"
+    ],
+    [
+      "Hans Maercker, Geschichte des Schwetzer Kreises, Stary i Nowy Jasiniec, s. 214–216",
+      "https://dlibra.bibliotekaelblaska.pl/Content/49706/Heft18.pdf#page=139"
+    ],
+    [
+      "Dwory i Pałace Polski, katalog województwa kujawsko-pomorskiego",
+      "https://dipp.info.pl/baza-dipp/kujawsko-pomorskie"
+    ]
+  ],
+  "powiaty": [
+    {
+      "slug": "bydgoszcz",
+      "nazwa": "Bydgoszcz",
+      "uwagi": [
+        "Osobno sprawdzam obiekty w obrębie dzisiejszego miasta. Lokalizację zaginionych siedzib pomagają ustalić plany i badania archeologiczne."
+      ],
+      "rezydencje": [
+        {
+          "nazwa": "Bydgoszcz — Pałacyk Lloyda, dom kapitana Otto Liedtkego",
+          "gmina": "Bydgoszcz",
+          "rodzaj": "Pałac",
+          "stan": "Karta w katalogu.",
+          "url": "https://www.visitbydgoszcz.pl/odkryj/trasy-zwiedzania/a/rejs-trasa-sloneczna",
+          "slug": "bydgoszcz-palacyk-lloyda"
+        },
+        {
+          "nazwa": "Bydgoszcz — Willa Ernsta Heinricha Dietza, Gdańska 48",
+          "gmina": "Bydgoszcz",
+          "rodzaj": "Pałac",
+          "stan": "Karta w katalogu.",
+          "url": "https://www.visitbydgoszcz.pl/odkryj/trasy-zwiedzania/dookola-srodmiescia",
+          "slug": "bydgoszcz-willa-dietza"
+        },
+        {
+          "nazwa": "Bydgoszcz — Willa Wilhelma Blumwego, Gdańska 50",
+          "gmina": "Bydgoszcz",
+          "rodzaj": "Pałac",
+          "stan": "Karta w katalogu.",
+          "url": "https://www.visitbydgoszcz.pl/odkryj/trasy-zwiedzania/dookola-srodmiescia",
+          "slug": "bydgoszcz-willa-blumwego"
+        },
+        {
+          "nazwa": "Bydgoszcz — Zamek królewski",
+          "gmina": "Bydgoszcz",
+          "rodzaj": "Zamek",
+          "stan": "Karta w katalogu.",
+          "url": "https://czasopisma.ukw.edu.pl/index.php/kronika-bydgoska/article/download/1802/1888/3067",
+          "slug": "bydgoszcz-zamek"
+        },
+        {
+          "nazwa": "Bydgoszcz (Fordon) — Wyszogród, dawna siedziba kasztelańska",
+          "gmina": "Bydgoszcz",
+          "rodzaj": "Zamek",
+          "stan": "Karta w katalogu.",
+          "url": "https://visitbydgoszcz.um.bydgoszcz.pl/okolice-bydgoszczy/stary-fordon-nadwislanska-perla-z-wlasna-historia",
+          "slug": "bydgoszcz-wyszogrod"
+        }
+      ]
+    },
+    {
+      "slug": "aleksandrowski",
+      "nazwa": "Powiat aleksandrowski",
+      "uwagi": [
+        "Sprawdzam dawną część pruską w dzisiejszej gminie wiejskiej Aleksandrów Kujawski, m.in. Zduny, Opoki, Opoczki i Wilkostowo."
+      ],
+      "rezydencje": [
+        {
+          "nazwa": "Zduny — Dwór i park",
+          "gmina": "Aleksandrów Kujawski",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/06/KUJ-rej_21.05.2026.pdf#page=1",
+          "slug": "zduny-aleksandrow-dwor"
+        }
+      ]
+    },
+    {
+      "slug": "bydgoski",
+      "nazwa": "Powiat bydgoski",
+      "uwagi": [
+        "W tej części Księstwa znajdował się między innymi ośrodek dóbr cysterskich w Koronowie. Stary i Nowy Jasiniec należały w tym okresie do zachodniopruskiego powiatu świeckiego."
+      ],
+      "rezydencje": [
+        {
+          "nazwa": "Brzoza — Pałacyk myśliwski Skórzewskich",
+          "gmina": "Nowa Wieś Wielka",
+          "rodzaj": "Pałac",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/06/KUJ-rej_21.05.2026.pdf#page=15",
+          "slug": "brzoza-palacyk-skorzewskich"
+        },
+        {
+          "nazwa": "Buszkowo — Dwór nr 66 i park",
+          "gmina": "Koronowo",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2025/62/oryginal/akt.pdf#page=66",
+          "slug": null
+        },
+        {
+          "nazwa": "Dąbrówka Nowa — Dawny dwór, wzmianki historyczne",
+          "gmina": "Sicienko",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2022/2108/oryginal/akt.pdf#page=19",
+          "slug": null
+        },
+        {
+          "nazwa": "Dziedzinek — Dwór nr 26 w ruinie i park",
+          "gmina": "Koronowo",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2025/62/oryginal/akt.pdf#page=66",
+          "slug": null
+        },
+        {
+          "nazwa": "Gądecz — Dwór i park",
+          "gmina": "Dobrcz",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/06/KUJ-rej_21.05.2026.pdf#page=12",
+          "slug": "gadecz-dobrcz-dwor"
+        },
+        {
+          "nazwa": "Glinki — Murowany dwór nr 14",
+          "gmina": "Koronowo",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2025/62/oryginal/akt.pdf#page=66",
+          "slug": null
+        },
+        {
+          "nazwa": "Gliszcz — Dwór z ok. 1900 roku z tzw. chlebówką",
+          "gmina": "Sicienko",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2022/2108/oryginal/akt.pdf#page=52",
+          "slug": null
+        },
+        {
+          "nazwa": "Goncarzewy — Utracony budynek rezydencjonalny zespołu folwarcznego",
+          "gmina": "Sicienko",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2022/2108/oryginal/akt.pdf#page=52",
+          "slug": null
+        },
+        {
+          "nazwa": "Gościeradz — Dwór Leona Wyczółkowskiego 1931–1934",
+          "gmina": "Koronowo",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2025/62/oryginal/akt.pdf#page=66",
+          "slug": "goscieradz-dwor"
+        },
+        {
+          "nazwa": "Huta — Dwór z poł. XIX w., park i folwark",
+          "gmina": "Koronowo",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2025/62/oryginal/akt.pdf#page=66",
+          "slug": "huta-koronowo-dwor"
+        },
+        {
+          "nazwa": "Karolewo — Dawne założenie dworskie z oficyną, zachowany park",
+          "gmina": "Dobrcz",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/06/KUJ-rej_21.05.2026.pdf#page=12",
+          "slug": "karolewo-dobrcz-dwor"
+        },
+        {
+          "nazwa": "Kasprowo — Dawny dwór i folwark",
+          "gmina": "Sicienko",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2022/2108/oryginal/akt.pdf#page=51",
+          "slug": null
+        },
+        {
+          "nazwa": "Koronowo — Pałac opata",
+          "gmina": "Koronowo",
+          "rodzaj": "Pałac",
+          "stan": "Karta w katalogu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2025/62/oryginal/akt.pdf#page=55",
+          "slug": "koronowo-palac-opata"
+        },
+        {
+          "nazwa": "Koronowo (Lipinki) — Dwór z 1880 r. i park",
+          "gmina": "Koronowo",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2025/62/oryginal/akt.pdf#page=67",
+          "slug": null
+        },
+        {
+          "nazwa": "Kotomierz — Dwór i park",
+          "gmina": "Dobrcz",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/06/KUJ-rej_21.05.2026.pdf#page=13",
+          "slug": "kotomierz-dobrcz-dwor"
+        },
+        {
+          "nazwa": "Krąpiewo — Dwór w ruinie i park",
+          "gmina": "Koronowo",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2025/62/oryginal/akt.pdf#page=67",
+          "slug": "krapiewo-koronowo-dwor"
+        },
+        {
+          "nazwa": "Kruszyn — Pałac z 1882 roku z parkiem, dziś szkoła",
+          "gmina": "Sicienko",
+          "rodzaj": "Pałac",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/06/KUJ-rej_21.05.2026.pdf#page=15",
+          "slug": "kruszyn-sicienko-palac"
+        },
+        {
+          "nazwa": "Lisi Ogon — Dwór przy Dworskiej 2",
+          "gmina": "Białe Błota",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2026/489/oryginal/akt.pdf#page=80",
+          "slug": null
+        },
+        {
+          "nazwa": "Lisi Ogon — Dwór przy Wiejskiej 1",
+          "gmina": "Białe Błota",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2026/489/oryginal/akt.pdf#page=80",
+          "slug": "lisi-ogon-dwor-wiejska"
+        },
+        {
+          "nazwa": "Lucim — Dwór z XVIII w., przekształcenia z XX w.",
+          "gmina": "Koronowo",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2025/62/oryginal/akt.pdf#page=67",
+          "slug": "lucim-koronowo-dwor"
+        },
+        {
+          "nazwa": "Łąsko Wielkie — Dwór nr 42 z 1921 r.",
+          "gmina": "Koronowo",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2025/62/oryginal/akt.pdf#page=67",
+          "slug": null
+        },
+        {
+          "nazwa": "Łukowiec — Dwór i budynek gospodarczy",
+          "gmina": "Sicienko",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2022/2108/oryginal/akt.pdf#page=88",
+          "slug": null
+        },
+        {
+          "nazwa": "Mąkowarsko (Kencerowo) — Dwór z lat 20. XX w.",
+          "gmina": "Koronowo",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2025/62/oryginal/akt.pdf#page=67",
+          "slug": null
+        },
+        {
+          "nazwa": "Mąkowarsko (Szewsowo) — Dwór z poł. XIX w. i park",
+          "gmina": "Koronowo",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2025/62/oryginal/akt.pdf#page=67",
+          "slug": null
+        },
+        {
+          "nazwa": "Mochle — Dwór z parkiem",
+          "gmina": "Sicienko",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/06/KUJ-rej_21.05.2026.pdf#page=16",
+          "slug": "mochle-sicienko-dwor"
+        },
+        {
+          "nazwa": "Nowy Dwór — Dwór z 1928 r. i park",
+          "gmina": "Koronowo",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2025/62/oryginal/akt.pdf#page=67",
+          "slug": "nowy-dwor-koronowo"
+        },
+        {
+          "nazwa": "Osówiec — Dwór z oficyną i park",
+          "gmina": "Sicienko",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/06/KUJ-rej_21.05.2026.pdf#page=16",
+          "slug": "osowiec-sicienko-dwor"
+        },
+        {
+          "nazwa": "Pauliny — Dwór i park",
+          "gmina": "Dobrcz",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/06/KUJ-rej_21.05.2026.pdf#page=13",
+          "slug": "pauliny-dobrcz-dwor"
+        },
+        {
+          "nazwa": "Samsieczno — Dawny dwór, przekaz gminny",
+          "gmina": "Sicienko",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2022/2108/oryginal/akt.pdf#page=31",
+          "slug": null
+        },
+        {
+          "nazwa": "Sicienko — Dwór Rehfeldtów, Bydgoska 11",
+          "gmina": "Sicienko",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2022/2108/oryginal/akt.pdf#page=48",
+          "slug": null
+        },
+        {
+          "nazwa": "Słupowo — Pałac i park, nr 130/A",
+          "gmina": "Sicienko",
+          "rodzaj": "Pałac",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/06/KUJ-rej_21.05.2026.pdf#page=16",
+          "slug": "slupowo-sicienko-palac"
+        },
+        {
+          "nazwa": "Stary Dwór (Bieskowo) — Dwór z końca XIX w. i pozostałości parku",
+          "gmina": "Koronowo",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2025/62/oryginal/akt.pdf#page=67",
+          "slug": null
+        },
+        {
+          "nazwa": "Strzelewo — Pałac przebudowany w latach 1968–1969, park",
+          "gmina": "Sicienko",
+          "rodzaj": "Pałac",
+          "stan": "Karta w katalogu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2022/2108/oryginal/akt.pdf#page=33",
+          "slug": "strzelewo-sicienko-palac"
+        },
+        {
+          "nazwa": "Trzebień — Pałac i park",
+          "gmina": "Dobrcz",
+          "rodzaj": "Pałac",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/06/KUJ-rej_21.05.2026.pdf#page=13",
+          "slug": "trzebien-dobrcz-palac"
+        },
+        {
+          "nazwa": "Trzęsacz — Dwór i park",
+          "gmina": "Dobrcz",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/06/KUJ-rej_21.05.2026.pdf#page=13",
+          "slug": "trzesacz-dobrcz-dwor"
+        },
+        {
+          "nazwa": "Wierzchucinek — Dwór z parkiem",
+          "gmina": "Sicienko",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://dipp.info.pl/baza-dipp/kujawsko-pomorskie/powiat-bydgoski/gmina-sicienko/dwor-wierzchucinek",
+          "slug": "wierzchucinek-dwor"
+        },
+        {
+          "nazwa": "Więzowno — Dwór nr 57 i pozostałości parku",
+          "gmina": "Koronowo",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2025/62/oryginal/akt.pdf#page=68",
+          "slug": null
+        },
+        {
+          "nazwa": "Witoldowo — Dwór i park z XIX w.",
+          "gmina": "Koronowo",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2025/62/oryginal/akt.pdf#page=68",
+          "slug": null
+        },
+        {
+          "nazwa": "Wojnowo — Dwór z parkiem i gorzelnią",
+          "gmina": "Sicienko",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/06/KUJ-rej_21.05.2026.pdf#page=16",
+          "slug": "wojnowo-sicienko-dwor"
+        },
+        {
+          "nazwa": "Wtelno (Wtelenko) — Eklektyczny dwór Becków, Pałacowa 2",
+          "gmina": "Koronowo",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2025/62/oryginal/akt.pdf#page=68",
+          "slug": "wtelenko-wtelno-dwor"
+        },
+        {
+          "nazwa": "Żołędowo — Dwór Moszczeńskich z parkiem",
+          "gmina": "Osielsko",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/06/KUJ-rej_21.05.2026.pdf#page=15",
+          "slug": "zoledowo-osielsko-dwor"
+        }
+      ]
+    },
+    {
+      "slug": "inowroclawski",
+      "nazwa": "Powiat inowrocławski",
+      "uwagi": [
+        "W wykazie znalazły się siedziby nad Gopłem, na Równinie Inowrocławskiej i w dolinie Noteci. W obrębie gminy Kruszwica dawną granicę sprawdzam przy poszczególnych miejscowościach."
+      ],
+      "rezydencje": [
+        {
+          "nazwa": "Balice — Dwór",
+          "gmina": "Janikowo",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://bip-v1-files.idcom-jst.pl/sites/46456/wiadomosci/741654/files/468zal.pdf#page=49",
+          "slug": null
+        },
+        {
+          "nazwa": "Będzitowo — Dwór",
+          "gmina": "Złotniki Kujawskie",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://dipp.info.pl/baza-dipp/kujawsko-pomorskie/powiat-inowroclawski/gmina-zlotniki-kujawskie/dwor-bedzitowo",
+          "slug": null
+        },
+        {
+          "nazwa": "Borkowo — Dwór",
+          "gmina": "Inowrocław (gmina wiejska)",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2023/1046/oryginal/akt.pdf#page=29",
+          "slug": "borkowo-kujawy"
+        },
+        {
+          "nazwa": "Broniewice — Pałac",
+          "gmina": "Janikowo",
+          "rodzaj": "Pałac",
+          "stan": "Karta w katalogu.",
+          "url": "https://dipp.info.pl/baza-dipp/kujawsko-pomorskie/powiat-inowroclawski/gmina-janikowo/palac-broniewice",
+          "slug": "broniewice"
+        },
+        {
+          "nazwa": "Brześć — Dwór nr 8",
+          "gmina": "Kruszwica",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://www.gminakruszwica.pl/sites/default/files/pliki/CZ%C4%98%C5%9A%C4%86%20TEKSTOWA%20UZASADNIENIA%20-%20KRUSZWICA_1.pdf#page=92",
+          "slug": "brzesc-kruszwica"
+        },
+        {
+          "nazwa": "Chełmiczki — Dwór nr 13",
+          "gmina": "Kruszwica",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://www.gminakruszwica.pl/sites/default/files/pliki/CZ%C4%98%C5%9A%C4%86%20TEKSTOWA%20UZASADNIENIA%20-%20KRUSZWICA_1.pdf#page=94",
+          "slug": "chelmiczki-kruszwica"
+        },
+        {
+          "nazwa": "Cieślin — Dwór",
+          "gmina": "Inowrocław (gmina wiejska)",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=49",
+          "slug": "cieslin-inowroclaw"
+        },
+        {
+          "nazwa": "Czyste — Dwór",
+          "gmina": "Inowrocław (gmina wiejska)",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=49",
+          "slug": "czyste-kujawy"
+        },
+        {
+          "nazwa": "Dębina — Dwór nr 16",
+          "gmina": "Janikowo",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://bip-v1-files.idcom-jst.pl/sites/46456/wiadomosci/741654/files/468zal.pdf#page=64",
+          "slug": null
+        },
+        {
+          "nazwa": "Dobiesławice — Dwór",
+          "gmina": "Rojewo",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2023/6757/akt.pdf#page=35",
+          "slug": "dobieslawice-rojewo"
+        },
+        {
+          "nazwa": "Dobieszewice — Dwór nr 8",
+          "gmina": "Janikowo",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://dipp.info.pl/baza-dipp/kujawsko-pomorskie/powiat-inowroclawski/gmina-janikowo/dwor-dobieszewice",
+          "slug": "dobieszewice"
+        },
+        {
+          "nazwa": "Dziewa — Dwór nr 1",
+          "gmina": "Dąbrowa Biskupia",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2023/6661/akt.pdf#page=33",
+          "slug": "dziewa-dabrowa-biskupia"
+        },
+        {
+          "nazwa": "Gęzowo — Dwór nr 29",
+          "gmina": "Gniewkowo",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://www.inforlex.pl/download/akty_pdf%2CU76%2C2023%2C356%2C8397.pdf#page=46",
+          "slug": "gezowo-gniewkowo"
+        },
+        {
+          "nazwa": "Giebnia — Dwór, ruina założenia",
+          "gmina": "Pakość",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2023/3014/akt.pdf#page=15",
+          "slug": null
+        },
+        {
+          "nazwa": "Giżewo — Dwór nr 11",
+          "gmina": "Kruszwica",
+          "rodzaj": "Dwór",
+          "stan": "ewidencja gminna, poz. 96",
+          "url": "https://www.gminakruszwica.pl/sites/default/files/pliki/CZ%C4%98%C5%9A%C4%86%20TEKSTOWA%20UZASADNIENIA%20-%20KRUSZWICA_1.pdf#page=95",
+          "slug": "gizewo-kruszwica"
+        },
+        {
+          "nazwa": "Głębokie — Dwór z parkiem i kaplicą grobową",
+          "gmina": "Kruszwica",
+          "rodzaj": "Dwór",
+          "stan": "rejestr 140/A",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=53",
+          "slug": "glebokie-kruszwica"
+        },
+        {
+          "nazwa": "Głogówiec — Pałac",
+          "gmina": "Janikowo",
+          "rodzaj": "Pałac",
+          "stan": "Karta w katalogu.",
+          "url": "https://dipp.info.pl/baza-dipp/kujawsko-pomorskie/powiat-inowroclawski/gmina-janikowo/palac-glogowiec",
+          "slug": "glogowiec-janikowo"
+        },
+        {
+          "nazwa": "Gniewkowo — Dawny zamek książąt kujawskich",
+          "gmina": "Gniewkowo",
+          "rodzaj": "Zamek",
+          "stan": "niezachowany, potwierdzony źródłowo",
+          "url": "https://rcin.org.pl/Content/233523/PDF/WA303_269195_e-book-cz2_Kujawy-kom.pdf#page=117",
+          "slug": "gniewkowo-zamek"
+        },
+        {
+          "nazwa": "Gniewkowo — Dwór przy ul. Powstańców Wielkopolskich",
+          "gmina": "Gniewkowo",
+          "rodzaj": "Dwór",
+          "stan": "ewidencja gminna, poz. 76 i 77",
+          "url": "https://www.inforlex.pl/download/akty_pdf%2CU76%2C2023%2C356%2C8397.pdf#page=47",
+          "slug": null
+        },
+        {
+          "nazwa": "Gniewkowo — Dwór starościński",
+          "gmina": "Gniewkowo",
+          "rodzaj": "Dwór",
+          "stan": "potwierdzony w XVI wieku, położenie do ustalenia",
+          "url": "https://rcin.org.pl/Content/233523/PDF/WA303_269195_e-book-cz2_Kujawy-kom.pdf#page=117",
+          "slug": "gniewkowo-dwor-staroscinski"
+        },
+        {
+          "nazwa": "Gnojno — Dwór",
+          "gmina": "Inowrocław (gmina wiejska)",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=49",
+          "slug": null
+        },
+        {
+          "nazwa": "Gocanowo — Dwór z parkiem",
+          "gmina": "Kruszwica",
+          "rodzaj": "Dwór",
+          "stan": "rejestr A/1016/1–2",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=53",
+          "slug": "gocanowo-kruszwica"
+        },
+        {
+          "nazwa": "Gocanówko — Dwór",
+          "gmina": "Kruszwica",
+          "rodzaj": "Dwór",
+          "stan": "ewidencja gminna, poz. 119",
+          "url": "https://www.gminakruszwica.pl/sites/default/files/pliki/CZ%C4%98%C5%9A%C4%86%20TEKSTOWA%20UZASADNIENIA%20-%20KRUSZWICA_1.pdf#page=96",
+          "slug": "gocanowko-kruszwica"
+        },
+        {
+          "nazwa": "Góra — Dwór Znanieckich",
+          "gmina": "Inowrocław (gmina wiejska)",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://dipp.info.pl/baza-dipp/kujawsko-pomorskie/powiat-inowroclawski/gmina-inowroclaw/dwor-gora",
+          "slug": "gora-dwor-znanieckich"
+        },
+        {
+          "nazwa": "Helenowo — Dwór",
+          "gmina": "Złotniki Kujawskie",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://dipp.info.pl/baza-dipp/kujawsko-pomorskie/powiat-inowroclawski/gmina-zlotniki-kujawskie/dwor-helenowo",
+          "slug": null
+        },
+        {
+          "nazwa": "Inowrocław — Dwór starostów, zwany Grodztwem, nieistniejący",
+          "gmina": "Inowrocław (miasto)",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://www.inowroclaw.powiat.pl/page/14186092/edytor/file/historia-starostwa-powiatowego-w-inowroclawiu-i-powiatu-inowroclawskiego.pdf#page=20",
+          "slug": null
+        },
+        {
+          "nazwa": "Inowrocław — Pałac mieszczański Bernharda Schwersenza, ul. Solankowa 33",
+          "gmina": "Inowrocław (miasto)",
+          "rodzaj": "Pałac",
+          "stan": "Karta w katalogu.",
+          "url": "https://zabytek.pl/pl/obiekty/inowroclaw-dom-palac-mieszczanski-ob-muzeum-im-jana-kasprowi",
+          "slug": "inowroclaw-palac-mieszczanski"
+        },
+        {
+          "nazwa": "Inowrocław — Willa Schudy zwana pałacykiem",
+          "gmina": "Inowrocław (miasto)",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://dipp.info.pl/baza-dipp/kujawsko-pomorskie/powiat-inowroclawski/gmina-inowroclaw/willa-palacyk-w-inowroclawiu",
+          "slug": "inowroclaw-willa-schudy"
+        },
+        {
+          "nazwa": "Inowrocław — Zamek książęcy i starościński, nieistniejący",
+          "gmina": "Inowrocław (miasto)",
+          "rodzaj": "Zamek",
+          "stan": "Karta w katalogu.",
+          "url": "https://www.inowroclaw.powiat.pl/page/14186092/edytor/file/historia-starostwa-powiatowego-w-inowroclawiu-i-powiatu-inowroclawskiego.pdf#page=20",
+          "slug": "inowroclaw-zamek"
+        },
+        {
+          "nazwa": "Jacewo — Dwór",
+          "gmina": "Inowrocław (gmina wiejska)",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2023/1046/oryginal/akt.pdf#page=30",
+          "slug": "jacewo-inowroclaw-dwor"
+        },
+        {
+          "nazwa": "Jaksice — Dwór",
+          "gmina": "Inowrocław (gmina wiejska)",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2023/1046/oryginal/akt.pdf#page=30",
+          "slug": null
+        },
+        {
+          "nazwa": "Janikowo — Dwór dyrektora cukrowni, ul. Jana Kasprowicza 60",
+          "gmina": "Janikowo",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://bip-v1-files.idcom-jst.pl/sites/46456/wiadomosci/741654/files/468zal.pdf#page=49",
+          "slug": null
+        },
+        {
+          "nazwa": "Janikowo — Pałac w dawnym Ostrowie, ul. Łączna 3",
+          "gmina": "Janikowo",
+          "rodzaj": "Pałac",
+          "stan": "Karta w katalogu.",
+          "url": "https://bip-v1-files.idcom-jst.pl/sites/46456/wiadomosci/741654/files/468zal.pdf#page=49",
+          "slug": "janikowo-ostrowo-palac"
+        },
+        {
+          "nazwa": "Jankowo — Pałac",
+          "gmina": "Pakość",
+          "rodzaj": "Pałac",
+          "stan": "Karta w katalogu.",
+          "url": "https://dipp.info.pl/baza-dipp/kujawsko-pomorskie/powiat-inowroclawski/gmina-pakosc/palac-jankowo",
+          "slug": "jankowo-pakosc"
+        },
+        {
+          "nazwa": "Janocin — Dwór z czasów Schendelów",
+          "gmina": "Kruszwica",
+          "rodzaj": "Dwór",
+          "stan": "relikty domu, rejestr obejmuje park",
+          "url": "https://mojakruszwica.pl/artykul/6503%2Ckilka-slow-o-wsi-janocin-i-rodzie-tarnowskich",
+          "slug": "janocin-kruszwica"
+        },
+        {
+          "nazwa": "Jordanowo — Dwór",
+          "gmina": "Złotniki Kujawskie",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://dipp.info.pl/baza-dipp/kujawsko-pomorskie/powiat-inowroclawski/gmina-zlotniki-kujawskie/dwor-jordanowo",
+          "slug": null
+        },
+        {
+          "nazwa": "Kaczkowo — Dwór z parkiem",
+          "gmina": "Gniewkowo",
+          "rodzaj": "Dwór",
+          "stan": "zachowany, rejestr A/1162/1–2",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=48",
+          "slug": "kaczkowo-gniewkowo"
+        },
+        {
+          "nazwa": "Karczyn — Dwór nr 1",
+          "gmina": "Kruszwica",
+          "rodzaj": "Dwór",
+          "stan": "karta NID, park odrębnie wpisany do rejestru A/280/1–3",
+          "url": "https://zabytek.pl/pl/obiekty/g-232107",
+          "slug": "karczyn-kruszwica"
+        },
+        {
+          "nazwa": "Kawęczyn — Pałac von Schencków",
+          "gmina": "Gniewkowo",
+          "rodzaj": "Pałac",
+          "stan": "zachowany, rejestr A/1140/1–4",
+          "url": "https://zabytek.pl/pl/obiekty/kaweczyn-zespol-dworsko-parkowy",
+          "slug": "kaweczyn-gniewkowo"
+        },
+        {
+          "nazwa": "Kłopot — Pałac",
+          "gmina": "Inowrocław (gmina wiejska)",
+          "rodzaj": "Pałac",
+          "stan": "Karta w katalogu.",
+          "url": "https://dipp.info.pl/baza-dipp/kujawsko-pomorskie/powiat-inowroclawski/gmina-inowroclaw/palac-klopot",
+          "slug": "klopot-inowroclaw"
+        },
+        {
+          "nazwa": "Kobylnica — Dwór nr 27",
+          "gmina": "Kruszwica",
+          "rodzaj": "Dwór",
+          "stan": "ewidencja gminna, poz. 150, nazwa na mapie z 1843",
+          "url": "https://www.gminakruszwica.pl/sites/default/files/pliki/CZ%C4%98%C5%9A%C4%86%20TEKSTOWA%20UZASADNIENIA%20-%20KRUSZWICA_1.pdf#page=97",
+          "slug": null
+        },
+        {
+          "nazwa": "Kobylniki — Pałac Wilamowitzów-Moellendorffów",
+          "gmina": "Kruszwica",
+          "rodzaj": "Pałac",
+          "stan": "zachowany, rejestr 93/A",
+          "url": "https://zabytek.pl/pl/obiekty/kobylniki-zespol-palacowy",
+          "slug": "kobylniki-kruszwica"
+        },
+        {
+          "nazwa": "Kołodziejewo — Dwór Nehringów, nieistniejący",
+          "gmina": "Janikowo",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://bip-v1-files.idcom-jst.pl/sites/46456/wiadomosci/741654/files/468zal.pdf#page=46",
+          "slug": null
+        },
+        {
+          "nazwa": "Kołodziejewo — Dwór w dawnym Langenhoffie",
+          "gmina": "Janikowo",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://bip-v1-files.idcom-jst.pl/sites/46456/wiadomosci/741654/files/468zal.pdf#page=46",
+          "slug": null
+        },
+        {
+          "nazwa": "Kołuda Mała — Pałac",
+          "gmina": "Janikowo",
+          "rodzaj": "Pałac",
+          "stan": "Karta w katalogu.",
+          "url": "https://zabytek.pl/pl/obiekty/g-259832",
+          "slug": "koluda-mala"
+        },
+        {
+          "nazwa": "Kołuda Wielka — Dwór",
+          "gmina": "Janikowo",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://dipp.info.pl/baza-dipp/kujawsko-pomorskie/powiat-inowroclawski/gmina-janikowo/dwor-koluda-wielka",
+          "slug": "koluda-wielka"
+        },
+        {
+          "nazwa": "Komaszyce — Dwór Wolskich",
+          "gmina": "Inowrocław (gmina wiejska)",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://dipp.info.pl/baza-dipp/kujawsko-pomorskie/powiat-inowroclawski/gmina-inowroclaw/dwor-komaszyce",
+          "slug": "komaszyce-dwor-wolskich"
+        },
+        {
+          "nazwa": "Konary — Dwór nr 8",
+          "gmina": "Dąbrowa Biskupia",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2023/6661/akt.pdf#page=32",
+          "slug": "konary-dabrowa-biskupia"
+        },
+        {
+          "nazwa": "Kościelec Kujawski — Pałac",
+          "gmina": "Pakość",
+          "rodzaj": "Pałac",
+          "stan": "już ujęte",
+          "url": "https://mpzp.igeomap.pl/doc/inowroclaw/pakosc/000.pdf#page=35",
+          "slug": "koscielec-kujawski"
+        },
+        {
+          "nazwa": "Krusza Podlotowa — Dwór",
+          "gmina": "Inowrocław (gmina wiejska)",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2023/1046/oryginal/akt.pdf#page=31",
+          "slug": null
+        },
+        {
+          "nazwa": "Krusza Zamkowa — Dwór",
+          "gmina": "Inowrocław (gmina wiejska)",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2023/1046/oryginal/akt.pdf#page=31",
+          "slug": null
+        },
+        {
+          "nazwa": "Kruszwica — Zamek królewski, Mysia Wieża",
+          "gmina": "Kruszwica",
+          "rodzaj": "Zamek",
+          "stan": "ruiny, rejestr A/866",
+          "url": "https://www.gminakruszwica.pl/page/mysia-wieza",
+          "slug": "kruszwica-zamek"
+        },
+        {
+          "nazwa": "Kruśliwiec — Dwór",
+          "gmina": "Inowrocław (gmina wiejska)",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=50",
+          "slug": "krusliwiec"
+        },
+        {
+          "nazwa": "Lachmirowice — Dwór z 1866 roku",
+          "gmina": "Kruszwica",
+          "rodzaj": "Dwór",
+          "stan": "rejestr A/218/1–4",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=53",
+          "slug": "lachmirowice-kruszwica"
+        },
+        {
+          "nazwa": "Latkowo — Dwór",
+          "gmina": "Inowrocław (gmina wiejska)",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=50",
+          "slug": null
+        },
+        {
+          "nazwa": "Leszcze — Dwór",
+          "gmina": "Złotniki Kujawskie",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://dipp.info.pl/baza-dipp/kujawsko-pomorskie/powiat-inowroclawski/gmina-zlotniki-kujawskie/dwor-leszcze",
+          "slug": "leszcze-zlotniki-kujawskie-dwor"
+        },
+        {
+          "nazwa": "Lipie — Dwór z zachowaną wieżą",
+          "gmina": "Gniewkowo",
+          "rodzaj": "Dwór",
+          "stan": "zachowana wieża, rejestr 109/A",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=48",
+          "slug": "lipie-gniewkowo"
+        },
+        {
+          "nazwa": "Lisewo Kościelne — Dwór",
+          "gmina": "Złotniki Kujawskie",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=56",
+          "slug": null
+        },
+        {
+          "nazwa": "Liszkowo — Pałac, pozostałości założenia przy nr 61",
+          "gmina": "Rojewo",
+          "rodzaj": "Pałac",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2023/6757/akt.pdf#page=46",
+          "slug": null
+        },
+        {
+          "nazwa": "Ludkowo — Dwór lub pozostałości założenia",
+          "gmina": "Pakość",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://www.gov.pl/attachment/3e39a45e-ca96-46d0-961d-266f6c1f163f#page=107",
+          "slug": null
+        },
+        {
+          "nazwa": "Ludzisko — Dwór",
+          "gmina": "Janikowo",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://bip-v1-files.idcom-jst.pl/sites/46456/wiadomosci/741654/files/468zal.pdf#page=47",
+          "slug": "ludzisko-dwor"
+        },
+        {
+          "nazwa": "Łącko — Dwór",
+          "gmina": "Pakość",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=54",
+          "slug": null
+        },
+        {
+          "nazwa": "Łojewo — Dwór",
+          "gmina": "Inowrocław (gmina wiejska)",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=50",
+          "slug": "lojewo-inowroclaw-dwor"
+        },
+        {
+          "nazwa": "Markowo — Dwór z parkiem i cmentarzem rodowym",
+          "gmina": "Gniewkowo",
+          "rodzaj": "Dwór",
+          "stan": "zachowany, rejestr 179/A",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=49",
+          "slug": "markowo-gniewkowo"
+        },
+        {
+          "nazwa": "Marulewy — Dwór określony jako pałac",
+          "gmina": "Inowrocław (gmina wiejska)",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=50",
+          "slug": "marulewy-dwor"
+        },
+        {
+          "nazwa": "Michałowo — Dwór nr 31",
+          "gmina": "Gniewkowo",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://www.inforlex.pl/download/akty_pdf%2CU76%2C2023%2C356%2C8397.pdf#page=49",
+          "slug": "michalowo-gniewkowo"
+        },
+        {
+          "nazwa": "Modliborzyce — Dwór nr 10",
+          "gmina": "Dąbrowa Biskupia",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2023/6661/akt.pdf#page=33",
+          "slug": "modliborzyce-dabrowa-biskupia"
+        },
+        {
+          "nazwa": "Olszewice — Pałac",
+          "gmina": "Inowrocław (gmina wiejska)",
+          "rodzaj": "Pałac",
+          "stan": "Karta w katalogu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2023/1046/oryginal/akt.pdf#page=29",
+          "slug": "olszewice-palac"
+        },
+        {
+          "nazwa": "Orłowo — Dwór",
+          "gmina": "Inowrocław (gmina wiejska)",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=50",
+          "slug": "orlowo-inowroclaw"
+        },
+        {
+          "nazwa": "Ostrowo nad Gopłem — Pałac z połowy XIX wieku",
+          "gmina": "Kruszwica",
+          "rodzaj": "Pałac",
+          "stan": "ewidencja gminna, poz. 353",
+          "url": "https://www.gminakruszwica.pl/sites/default/files/pliki/CZ%C4%98%C5%9A%C4%86%20TEKSTOWA%20UZASADNIENIA%20-%20KRUSZWICA_1.pdf#page=105",
+          "slug": "ostrowo-nad-goplem"
+        },
+        {
+          "nazwa": "Ostrówek — Dwór Jarmułt-Mlickich",
+          "gmina": "Kruszwica",
+          "rodzaj": "Dwór",
+          "stan": "ruina, rejestr 92/A; fotografia archiwalna w źródle",
+          "url": "https://mojakruszwica.pl/artykul/25794%2Cdawne-dzieje-o-potrzymiechu-i-mlickich-z-ostrowka-cz-1",
+          "slug": "ostrowek-kruszwica"
+        },
+        {
+          "nazwa": "Pakość — Dworek przy ul. Barcińskiej 3",
+          "gmina": "Pakość",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://mpzp.igeomap.pl/doc/inowroclaw/pakosc/000.pdf#page=35",
+          "slug": null
+        },
+        {
+          "nazwa": "Pakość — Zamek, relikty w kościele reformatów",
+          "gmina": "Pakość",
+          "rodzaj": "Zamek",
+          "stan": "Karta w katalogu.",
+          "url": "https://mpzp.igeomap.pl/doc/inowroclaw/pakosc/000.pdf#page=34",
+          "slug": "pakosc-zamek"
+        },
+        {
+          "nazwa": "Palczyn — Dwór",
+          "gmina": "Złotniki Kujawskie",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=56",
+          "slug": null
+        },
+        {
+          "nazwa": "Parchanie — Dwór gen. Władysława Sikorskiego",
+          "gmina": "Dąbrowa Biskupia",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2023/6661/akt.pdf#page=31",
+          "slug": "parchanie-dwor-sikorskiego"
+        },
+        {
+          "nazwa": "Pieranie — Dwór nr 28–29",
+          "gmina": "Dąbrowa Biskupia",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2023/6661/akt.pdf#page=31",
+          "slug": "pieranie-dwor"
+        },
+        {
+          "nazwa": "Piotrkowice — Dwór",
+          "gmina": "Inowrocław (gmina wiejska)",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=50",
+          "slug": "piotrkowice-kujawy"
+        },
+        {
+          "nazwa": "Pławin — Dwór",
+          "gmina": "Inowrocław (gmina wiejska)",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2023/1046/oryginal/akt.pdf#page=31",
+          "slug": null
+        },
+        {
+          "nazwa": "Pławinek — Dwór",
+          "gmina": "Inowrocław (gmina wiejska)",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2023/1046/oryginal/akt.pdf#page=31",
+          "slug": null
+        },
+        {
+          "nazwa": "Polanowice — Pałac",
+          "gmina": "Kruszwica",
+          "rodzaj": "Pałac",
+          "stan": "rejestr A/476/1–2",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=54",
+          "slug": "polanowice-kruszwica"
+        },
+        {
+          "nazwa": "Polanowice — Starszy dwór, późniejsza oficyna",
+          "gmina": "Kruszwica",
+          "rodzaj": "Dwór",
+          "stan": "odrębna siedziba Pelet-Narbonne przy zespole pałacowym",
+          "url": "https://www.polskiezabytki.pl/m/obiekt/1251/Polanowice/",
+          "slug": null
+        },
+        {
+          "nazwa": "Popowo — Pałac z drugiej połowy XIX wieku",
+          "gmina": "Kruszwica",
+          "rodzaj": "Pałac",
+          "stan": "ewidencja gminna, poz. 418",
+          "url": "https://www.gminakruszwica.pl/sites/default/files/pliki/CZ%C4%98%C5%9A%C4%86%20TEKSTOWA%20UZASADNIENIA%20-%20KRUSZWICA_1.pdf#page=107",
+          "slug": "popowo-kruszwica"
+        },
+        {
+          "nazwa": "Przedbojewice — Dwór nr 15",
+          "gmina": "Kruszwica",
+          "rodzaj": "Dwór",
+          "stan": "ewidencja gminna, poz. 428",
+          "url": "https://www.gminakruszwica.pl/sites/default/files/pliki/CZ%C4%98%C5%9A%C4%86%20TEKSTOWA%20UZASADNIENIA%20-%20KRUSZWICA_1.pdf#page=107",
+          "slug": "przedbojewice-kruszwica"
+        },
+        {
+          "nazwa": "Radojewice — Dwór",
+          "gmina": "Dąbrowa Biskupia",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2023/6661/akt.pdf#page=35",
+          "slug": null
+        },
+        {
+          "nazwa": "Rucewko — Dwór",
+          "gmina": "Złotniki Kujawskie",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=57",
+          "slug": null
+        },
+        {
+          "nazwa": "Rucewo — Dwór",
+          "gmina": "Złotniki Kujawskie",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=57",
+          "slug": "rucewo"
+        },
+        {
+          "nazwa": "Rybitwy — Dwór, zaginiony",
+          "gmina": "Pakość",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://zamki.rotmanka.com/portfolio/rybitwy-neogotycki-dwor-zarzadcow/",
+          "slug": null
+        },
+        {
+          "nazwa": "Sikorowo — Dwór",
+          "gmina": "Inowrocław (gmina wiejska)",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2023/1046/oryginal/akt.pdf#page=32",
+          "slug": null
+        },
+        {
+          "nazwa": "Skalmierowice — Dwór nr 18",
+          "gmina": "Gniewkowo",
+          "rodzaj": "Dwór",
+          "stan": "zachowany, ewidencja gminna, poz. 192",
+          "url": "https://www.inforlex.pl/download/akty_pdf%2CU76%2C2023%2C356%2C8397.pdf#page=50",
+          "slug": "skalmierowice-gniewkowo"
+        },
+        {
+          "nazwa": "Sławęcinek — Dwór",
+          "gmina": "Inowrocław (gmina wiejska)",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2023/1046/oryginal/akt.pdf#page=32",
+          "slug": null
+        },
+        {
+          "nazwa": "Słońsko — Dwór",
+          "gmina": "Inowrocław (gmina wiejska)",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2023/1046/oryginal/akt.pdf#page=32",
+          "slug": null
+        },
+        {
+          "nazwa": "Sobiesiernie — Dwór nr 9",
+          "gmina": "Dąbrowa Biskupia",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=48",
+          "slug": "sobiesiernie-dwor"
+        },
+        {
+          "nazwa": "Sójkowo — Dwór",
+          "gmina": "Inowrocław (gmina wiejska)",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2023/1046/oryginal/akt.pdf#page=33",
+          "slug": null
+        },
+        {
+          "nazwa": "Strzemkowo — Dwór, rozebrany w latach 60. XX w.",
+          "gmina": "Inowrocław (gmina wiejska)",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://mpzp.igeomap.pl/doc/inowroclaw/inowroclaw/000.pdf#page=42",
+          "slug": null
+        },
+        {
+          "nazwa": "Sukowy — Dwór z parkiem",
+          "gmina": "Kruszwica",
+          "rodzaj": "Pałac",
+          "stan": "rejestr 183/A",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=54",
+          "slug": "sukowy-kruszwica"
+        },
+        {
+          "nazwa": "Szadłowice — Dwór nr 1",
+          "gmina": "Gniewkowo",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://www.inforlex.pl/download/akty_pdf%2CU76%2C2023%2C356%2C8397.pdf#page=50",
+          "slug": "szadlowice-gniewkowo"
+        },
+        {
+          "nazwa": "Szarlej — Dwór z parkiem",
+          "gmina": "Kruszwica",
+          "rodzaj": "Dwór",
+          "stan": "rejestr 169/A, odrębny od zamku",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=54",
+          "slug": "szarlej-dwor"
+        },
+        {
+          "nazwa": "Szarlej — Zamek książęcy w Ostrowie Krzyckim",
+          "gmina": "Kruszwica",
+          "rodzaj": "Zamek",
+          "stan": "grodzisko, rozpoznane naukowo",
+          "url": "https://bibliotekanauki.pl/articles/1887382.pdf",
+          "slug": "szarlej-zamek"
+        },
+        {
+          "nazwa": "Ściborze — Dwór nr 71",
+          "gmina": "Rojewo",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2023/6757/akt.pdf#page=47",
+          "slug": "sciborze-rojewo"
+        },
+        {
+          "nazwa": "Trzaski — Dwór",
+          "gmina": "Inowrocław (gmina wiejska)",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2023/1046/oryginal/akt.pdf#page=33",
+          "slug": null
+        },
+        {
+          "nazwa": "Tuczno — Pałac",
+          "gmina": "Złotniki Kujawskie",
+          "rodzaj": "Pałac",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=57",
+          "slug": "tuczno-zlotniki-kujawskie"
+        },
+        {
+          "nazwa": "Tupadły — Dwór, poświadczony w opisie zespołu",
+          "gmina": "Złotniki Kujawskie",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://www.gov.pl/attachment/143037b5-83a5-4363-8331-abe0dd0a75d7#page=108",
+          "slug": null
+        },
+        {
+          "nazwa": "Warzyn — Dwór z parkiem",
+          "gmina": "Gniewkowo",
+          "rodzaj": "Dwór",
+          "stan": "rejestr A/205/1–2",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=49",
+          "slug": "warzyn-gniewkowo"
+        },
+        {
+          "nazwa": "Węgierce — Pałac Dembińskich",
+          "gmina": "Pakość",
+          "rodzaj": "Pałac",
+          "stan": "Karta w katalogu.",
+          "url": "https://zabytek.pl/pl/obiekty/wegierce-zalozenie-palacowo-parkowe",
+          "slug": "wegierce-pakosc"
+        },
+        {
+          "nazwa": "Wierzbiczany — Domek myśliwski",
+          "gmina": "Gniewkowo",
+          "rodzaj": "Dwór",
+          "stan": "ewidencja gminna, poz. 227, część zespołu pałacowego",
+          "url": "https://www.inforlex.pl/download/akty_pdf%2CU76%2C2023%2C356%2C8397.pdf#page=50",
+          "slug": null
+        },
+        {
+          "nazwa": "Wierzbiczany — Pałac projektu Stülera",
+          "gmina": "Gniewkowo",
+          "rodzaj": "Pałac",
+          "stan": "zachowany, rejestr A/1101/1–2",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=49",
+          "slug": "wierzbiczany-gniewkowo"
+        },
+        {
+          "nazwa": "Wierzchosławice — Siedziba z wieżą pod nr 28",
+          "gmina": "Gniewkowo",
+          "rodzaj": "Pałac",
+          "stan": "zachowana, rejestr 176/A",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=49",
+          "slug": "wierzchoslawice-gniewkowo"
+        },
+        {
+          "nazwa": "Więcławice — Dwór nr 11",
+          "gmina": "Gniewkowo",
+          "rodzaj": "Dwór",
+          "stan": "zachowany, rejestr 110/A, ewidencja poz. 243",
+          "url": "https://www.inforlex.pl/download/akty_pdf%2CU76%2C2023%2C356%2C8397.pdf#page=51",
+          "slug": "wieclawice-11"
+        },
+        {
+          "nazwa": "Więcławice — Stary dwór nr 2",
+          "gmina": "Gniewkowo",
+          "rodzaj": "Dwór",
+          "stan": "odrębny wpis w ewidencji gminnej, poz. 241",
+          "url": "https://www.inforlex.pl/download/akty_pdf%2CU76%2C2023%2C356%2C8397.pdf#page=51",
+          "slug": null
+        },
+        {
+          "nazwa": "Witowice — Dwór nr 24",
+          "gmina": "Kruszwica",
+          "rodzaj": "Dwór",
+          "stan": "ewidencja gminna, poz. 560",
+          "url": "https://www.gminakruszwica.pl/sites/default/files/pliki/CZ%C4%98%C5%9A%C4%86%20TEKSTOWA%20UZASADNIENIA%20-%20KRUSZWICA_1.pdf#page=110",
+          "slug": "witowice-kruszwica"
+        },
+        {
+          "nazwa": "Wola Stanomińska — Dwór nr 2",
+          "gmina": "Dąbrowa Biskupia",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=48",
+          "slug": "wola-stanominska"
+        },
+        {
+          "nazwa": "Wybranowo — Dwór nr 26",
+          "gmina": "Rojewo",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2023/6757/akt.pdf#page=47",
+          "slug": "wybranowo-rojewo"
+        },
+        {
+          "nazwa": "Zagajewiczki — Dwór nr 12",
+          "gmina": "Dąbrowa Biskupia",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2023/6661/akt.pdf#page=32",
+          "slug": "zagajewiczki-dabrowa-biskupia"
+        },
+        {
+          "nazwa": "Żerniki — Dwór z parkiem",
+          "gmina": "Kruszwica",
+          "rodzaj": "Dwór",
+          "stan": "rejestr A/281/1–2",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=54",
+          "slug": "zerniki-kruszwica"
+        }
+      ]
+    },
+    {
+      "slug": "mogilenski",
+      "nazwa": "Powiat mogileński",
+      "uwagi": [
+        "W gminie Jeziora Wielkie przebieg dawnej granicy weryfikuję na mapach i w źródłach lokalnych. We wsi podzielonej po 1967 roku Białotul i Czarnotul zachowały odrębne siedziby."
+      ],
+      "rezydencje": [
+        {
+          "nazwa": "Białotul — Dwór z parkiem",
+          "gmina": "Mogilno",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://mogilno.archiwum.bip.net.pl/pliki/13904/Uchwa%C5%82a_Nr_XLVI_499_14_Rady_Miejskiej_z_15_pa%C5%BAdziernika_2014.pdf#page=42",
+          "slug": "bialotul-mogilno-dwor"
+        },
+        {
+          "nazwa": "Bielice — Dwór z parkiem",
+          "gmina": "Mogilno",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://mogilno.archiwum.bip.net.pl/pliki/13904/Uchwa%C5%82a_Nr_XLVI_499_14_Rady_Miejskiej_z_15_pa%C5%BAdziernika_2014.pdf#page=43",
+          "slug": "bielice-mogilno-dwor"
+        },
+        {
+          "nazwa": "Bożejewice — Dawny dwór, zachowany park",
+          "gmina": "Strzelno",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://jbc.bj.uj.edu.pl/Content/232569/PDF/DIGDRUK001077.pdf#page=55",
+          "slug": "bozejewice-strzelno-dwor"
+        },
+        {
+          "nazwa": "Bronisław — Dwór",
+          "gmina": "Strzelno",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2024/7274/oryginal/akt.pdf#page=47",
+          "slug": "bronislaw-strzelno-dwor"
+        },
+        {
+          "nazwa": "Budy — Dwór i pozostałość parku",
+          "gmina": "Jeziora Wielkie",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://bip-v1-files.idcom-jst.pl/sites/46289/wiadomosci/802525/files/uchwaa_nr_xli_232_2022_program_opieki_nad_zabytkami.pdf#page=30",
+          "slug": "budy-jeziora-wielkie-dwor"
+        },
+        {
+          "nazwa": "Czarnotul — Dwór z parkiem",
+          "gmina": "Mogilno",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://mogilno.archiwum.bip.net.pl/pliki/13904/Uchwa%C5%82a_Nr_XLVI_499_14_Rady_Miejskiej_z_15_pa%C5%BAdziernika_2014.pdf#page=20",
+          "slug": "czarnotul-mogilno-dwor"
+        },
+        {
+          "nazwa": "Dąbrowa — Dwór przy ul. Kasztanowej (dawny folwark)",
+          "gmina": "Dąbrowa",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://bip-v1-files.idcom-jst.pl/sites/47271/wiadomosci/531011/files/8projuchwxv2020_w_spr_progopieki_nad_zabyt_gmdabrowa_1662020rscalone.pdf#page=18",
+          "slug": "dabrowa-mogilno-dwor-kasztanowa"
+        },
+        {
+          "nazwa": "Dąbrowa — Dwór przy ul. Parkowej",
+          "gmina": "Dąbrowa",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://bip-v1-files.idcom-jst.pl/sites/47271/wiadomosci/531011/files/8projuchwxv2020_w_spr_progopieki_nad_zabyt_gmdabrowa_1662020rscalone.pdf#page=44",
+          "slug": "dabrowa-mogilno-dwor-parkowa"
+        },
+        {
+          "nazwa": "Golejewo — Dwór i pozostałość parku",
+          "gmina": "Jeziora Wielkie",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://bip-v1-files.idcom-jst.pl/sites/46289/wiadomosci/802525/files/uchwaa_nr_xli_232_2022_program_opieki_nad_zabytkami.pdf#page=30",
+          "slug": "golejewo-jeziora-wielkie-dwor"
+        },
+        {
+          "nazwa": "Goryszewo — Dwór z parkiem",
+          "gmina": "Mogilno",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://mogilno.archiwum.bip.net.pl/pliki/13904/Uchwa%C5%82a_Nr_XLVI_499_14_Rady_Miejskiej_z_15_pa%C5%BAdziernika_2014.pdf#page=22",
+          "slug": "goryszewo-mogilno-dwor"
+        },
+        {
+          "nazwa": "Gozdawa — Dwór z parkiem",
+          "gmina": "Mogilno",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://mogilno.archiwum.bip.net.pl/pliki/13904/Uchwa%C5%82a_Nr_XLVI_499_14_Rady_Miejskiej_z_15_pa%C5%BAdziernika_2014.pdf#page=43",
+          "slug": "gozdawa-mogilno-dwor"
+        },
+        {
+          "nazwa": "Górki — Dwór z parkiem",
+          "gmina": "Strzelno",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2024/7274/oryginal/akt.pdf#page=48",
+          "slug": "gorki-strzelno-dwor"
+        },
+        {
+          "nazwa": "Jaworowo — Dwór z parkiem",
+          "gmina": "Strzelno",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2024/7274/oryginal/akt.pdf#page=64",
+          "slug": "jaworowo-strzelno-dwor"
+        },
+        {
+          "nazwa": "Jeziorki — Dwór",
+          "gmina": "Strzelno",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://dipp.info.pl/baza-dipp/kujawsko-pomorskie/powiat-mogilenski/gmina-strzelno/dwor-jeziorki",
+          "slug": "jeziorki-strzelno-dwor"
+        },
+        {
+          "nazwa": "Kościeszki — Dwór z parkiem",
+          "gmina": "Jeziora Wielkie",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://bip-v1-files.idcom-jst.pl/sites/46289/wiadomosci/802525/files/uchwaa_nr_xli_232_2022_program_opieki_nad_zabytkami.pdf#page=30",
+          "slug": "koscieszki-dwor"
+        },
+        {
+          "nazwa": "Krzekotowo — Dwór, późniejsza szkoła",
+          "gmina": "Dąbrowa",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://bip-v1-files.idcom-jst.pl/sites/47271/wiadomosci/531011/files/8projuchwxv2020_w_spr_progopieki_nad_zabyt_gmdabrowa_1662020rscalone.pdf#page=22",
+          "slug": "krzekotowo-dwor"
+        },
+        {
+          "nazwa": "Krzyżownica — Dwór",
+          "gmina": "Mogilno",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://mogilno.archiwum.bip.net.pl/pliki/13904/Uchwa%C5%82a_Nr_XLVI_499_14_Rady_Miejskiej_z_15_pa%C5%BAdziernika_2014.pdf#page=23",
+          "slug": "krzyzownica-mogilno-dwor"
+        },
+        {
+          "nazwa": "Kuśnierz — Dwór Pętkowskich z parkiem",
+          "gmina": "Jeziora Wielkie",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://konin.pttk.pl/wp-content/uploads/2022/12/12_0415.pdf#page=1",
+          "slug": "kusnierz-dwor"
+        },
+        {
+          "nazwa": "Lubieszewo — Dwór",
+          "gmina": "Mogilno",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://mogilno.archiwum.bip.net.pl/pliki/13904/Uchwa%C5%82a_Nr_XLVI_499_14_Rady_Miejskiej_z_15_pa%C5%BAdziernika_2014.pdf#page=23",
+          "slug": "lubieszewo-mogilno-dwor"
+        },
+        {
+          "nazwa": "Marcinkowo — Dwór z folwarkiem i parkiem",
+          "gmina": "Mogilno",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://mogilno.archiwum.bip.net.pl/pliki/13904/Uchwa%C5%82a_Nr_XLVI_499_14_Rady_Miejskiej_z_15_pa%C5%BAdziernika_2014.pdf#page=23",
+          "slug": "marcinkowo-mogilno-dwor"
+        },
+        {
+          "nazwa": "Markowice — Dwór z parkiem",
+          "gmina": "Strzelno",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2024/7274/oryginal/akt.pdf#page=65",
+          "slug": "markowice"
+        },
+        {
+          "nazwa": "Olsza — Dwór",
+          "gmina": "Mogilno",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://mogilno.archiwum.bip.net.pl/pliki/13904/Uchwa%C5%82a_Nr_XLVI_499_14_Rady_Miejskiej_z_15_pa%C5%BAdziernika_2014.pdf#page=28",
+          "slug": "olsza-mogilno-dwor"
+        },
+        {
+          "nazwa": "Ostrowo — Dwór",
+          "gmina": "Strzelno",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2024/7274/oryginal/akt.pdf#page=67",
+          "slug": "ostrowo-strzelno-dwor"
+        },
+        {
+          "nazwa": "Parlin — Dwór",
+          "gmina": "Dąbrowa",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://bip-v1-files.idcom-jst.pl/sites/47271/wiadomosci/531011/files/8projuchwxv2020_w_spr_progopieki_nad_zabyt_gmdabrowa_1662020rscalone.pdf#page=18",
+          "slug": "parlin-dabrowa-dwor"
+        },
+        {
+          "nazwa": "Procyń — Dwór z parkiem",
+          "gmina": "Mogilno",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://mogilno.archiwum.bip.net.pl/pliki/13904/Uchwa%C5%82a_Nr_XLVI_499_14_Rady_Miejskiej_z_15_pa%C5%BAdziernika_2014.pdf#page=28",
+          "slug": "procyn-mogilno-dwor"
+        },
+        {
+          "nazwa": "Rzadkwin — Dwór z parkiem",
+          "gmina": "Strzelno",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2024/7274/oryginal/akt.pdf#page=49",
+          "slug": "rzadkwin-dwor"
+        },
+        {
+          "nazwa": "Rzeszynek — Dwór i park",
+          "gmina": "Jeziora Wielkie",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://bip-v1-files.idcom-jst.pl/sites/46289/wiadomosci/802525/files/uchwaa_nr_xli_232_2022_program_opieki_nad_zabytkami.pdf#page=31",
+          "slug": "rzeszynek-dwor"
+        },
+        {
+          "nazwa": "Sędowo — Pałac",
+          "gmina": "Dąbrowa",
+          "rodzaj": "Pałac",
+          "stan": "Karta w katalogu.",
+          "url": "https://bip-v1-files.idcom-jst.pl/sites/47271/wiadomosci/531011/files/8projuchwxv2020_w_spr_progopieki_nad_zabyt_gmdabrowa_1662020rscalone.pdf#page=19",
+          "slug": "sedowo-dabrowa-palac"
+        },
+        {
+          "nazwa": "Siemionki — Dwór z parkiem",
+          "gmina": "Jeziora Wielkie",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://bip-v1-files.idcom-jst.pl/sites/46289/wiadomosci/802525/files/uchwaa_nr_xli_232_2022_program_opieki_nad_zabytkami.pdf#page=32",
+          "slug": "siemionki-dwor"
+        },
+        {
+          "nazwa": "Sierakówek — Dwór z zabudową folwarczną",
+          "gmina": "Jeziora Wielkie",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://bip-v1-files.idcom-jst.pl/sites/46289/wiadomosci/802525/files/uchwaa_nr_xli_232_2022_program_opieki_nad_zabytkami.pdf#page=32",
+          "slug": "sierakowek-dwor"
+        },
+        {
+          "nazwa": "Słaboszewko — Dwór",
+          "gmina": "Dąbrowa",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://bip-v1-files.idcom-jst.pl/sites/47271/wiadomosci/531011/files/8projuchwxv2020_w_spr_progopieki_nad_zabyt_gmdabrowa_1662020rscalone.pdf#page=24",
+          "slug": "slaboszewko-dwor"
+        },
+        {
+          "nazwa": "Sławsko Dolne — Dwór",
+          "gmina": "Strzelno",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2024/7274/oryginal/akt.pdf#page=67",
+          "slug": "slawsko-dolne-strzelno-dwor"
+        },
+        {
+          "nazwa": "Strzelce — Dwór z parkiem",
+          "gmina": "Mogilno",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://mogilno.archiwum.bip.net.pl/pliki/13904/Uchwa%C5%82a_Nr_XLVI_499_14_Rady_Miejskiej_z_15_pa%C5%BAdziernika_2014.pdf#page=29",
+          "slug": "strzelce-mogilno-dwor"
+        },
+        {
+          "nazwa": "Strzelno — Dwór prepozytów",
+          "gmina": "Strzelno",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2024/7274/oryginal/akt.pdf#page=50",
+          "slug": "strzelno-dwor-prepozytow"
+        },
+        {
+          "nazwa": "Strzelno Klasztorne — Dwór folwarczny z parkiem",
+          "gmina": "Strzelno",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2024/7274/oryginal/akt.pdf#page=74",
+          "slug": null
+        },
+        {
+          "nazwa": "Sucharzewo — Dwór, późniejsza szkoła",
+          "gmina": "Dąbrowa",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://bip-v1-files.idcom-jst.pl/sites/47271/wiadomosci/531011/files/8projuchwxv2020_w_spr_progopieki_nad_zabyt_gmdabrowa_1662020rscalone.pdf#page=20",
+          "slug": "sucharzewo-dabrowa-dwor"
+        },
+        {
+          "nazwa": "Szczeglin — Dwór i park",
+          "gmina": "Mogilno",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://mogilno.archiwum.bip.net.pl/pliki/13904/Uchwa%C5%82a_Nr_XLVI_499_14_Rady_Miejskiej_z_15_pa%C5%BAdziernika_2014.pdf#page=47",
+          "slug": "szczeglin-dwor"
+        },
+        {
+          "nazwa": "Targownica — Dwór",
+          "gmina": "Mogilno",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://mogilno.archiwum.bip.net.pl/pliki/13904/Uchwa%C5%82a_Nr_XLVI_499_14_Rady_Miejskiej_z_15_pa%C5%BAdziernika_2014.pdf#page=29",
+          "slug": "targownica-dwor"
+        },
+        {
+          "nazwa": "Twierdzin — Dwór z folwarkiem i parkiem",
+          "gmina": "Mogilno",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://mogilno.archiwum.bip.net.pl/pliki/13904/Uchwa%C5%82a_Nr_XLVI_499_14_Rady_Miejskiej_z_15_pa%C5%BAdziernika_2014.pdf#page=29",
+          "slug": "twierdzin-mogilno-dwor"
+        },
+        {
+          "nazwa": "Wieniec — Dwór z parkiem",
+          "gmina": "Mogilno",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://mogilno.archiwum.bip.net.pl/pliki/13904/Uchwa%C5%82a_Nr_XLVI_499_14_Rady_Miejskiej_z_15_pa%C5%BAdziernika_2014.pdf#page=47",
+          "slug": "wieniec-mogilno-dwor"
+        },
+        {
+          "nazwa": "Wójcin — Pałac z folwarkiem",
+          "gmina": "Jeziora Wielkie",
+          "rodzaj": "Pałac",
+          "stan": "Karta w katalogu.",
+          "url": "https://zabytek.pl/pl/obiekty/zespol-palacowo-folwarcz-930780",
+          "slug": "wojcin-jeziora-palac"
+        },
+        {
+          "nazwa": "Wszedzień — Dwór nr 32 i folwark",
+          "gmina": "Mogilno",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://mogilno.archiwum.bip.net.pl/pliki/13904/Uchwa%C5%82a_Nr_XLVI_499_14_Rady_Miejskiej_z_15_pa%C5%BAdziernika_2014.pdf#page=30",
+          "slug": "wszedzien-mogilno-dwor"
+        },
+        {
+          "nazwa": "Zofijówka — Dwór z folwarkiem i parkiem",
+          "gmina": "Strzelno",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2024/7274/oryginal/akt.pdf#page=75",
+          "slug": null
+        },
+        {
+          "nazwa": "Żabienko — Dwór",
+          "gmina": "Mogilno",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://mogilno.archiwum.bip.net.pl/pliki/13904/Uchwa%C5%82a_Nr_XLVI_499_14_Rady_Miejskiej_z_15_pa%C5%BAdziernika_2014.pdf#page=31",
+          "slug": "zabienko-mogilno-dwor"
+        },
+        {
+          "nazwa": "Żegotki — Dwór z parkiem",
+          "gmina": "Strzelno",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2024/7274/oryginal/akt.pdf#page=75",
+          "slug": "zegotki-dwor"
+        }
+      ]
+    },
+    {
+      "slug": "nakielski",
+      "nazwa": "Powiat nakielski",
+      "uwagi": [
+        "Przejrzałem wykazy dla Kcyni, Mroczy, Nakła nad Notecią, Sadek i Szubina. Na tym odcinku szlaku tradycje Krajny splatają się z dziejami Pałuk."
+      ],
+      "rezydencje": [
+        {
+          "nazwa": "Broniewo — Dwór",
+          "gmina": "Sadki",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=70",
+          "slug": "broniewo-sadki"
+        },
+        {
+          "nazwa": "Chobielin — Dwór młynarza",
+          "gmina": "Szubin",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=70",
+          "slug": "chobielin-dwor"
+        },
+        {
+          "nazwa": "Chomętowo — Dwór (nr 10)",
+          "gmina": "Szubin",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/109#page=1",
+          "slug": "chometowo-szubin"
+        },
+        {
+          "nazwa": "Chraplewo — Dwór",
+          "gmina": "Szubin",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=70",
+          "slug": "chraplewo-szubin"
+        },
+        {
+          "nazwa": "Chrząstkowo — Dwór",
+          "gmina": "Nakło nad Notecią",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=68",
+          "slug": "chrzastowo-naklo"
+        },
+        {
+          "nazwa": "Chwaliszewo — Pałac",
+          "gmina": "Kcynia",
+          "rodzaj": "Pałac",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=67",
+          "slug": "chwaliszewo-kcynia"
+        },
+        {
+          "nazwa": "Ciężkowo — Dwór",
+          "gmina": "Szubin",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/109#page=1",
+          "slug": null
+        },
+        {
+          "nazwa": "Dąbrówka Słupska — Dwór (nr 4)",
+          "gmina": "Szubin",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/109#page=2",
+          "slug": "dabrowka-slupska"
+        },
+        {
+          "nazwa": "Dębionek — Dwór (nr 9)",
+          "gmina": "Sadki",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/108#page=1",
+          "slug": null
+        },
+        {
+          "nazwa": "Dobieszewko — Dwór",
+          "gmina": "Kcynia",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://dipp.info.pl/baza-dipp/kujawsko-pomorskie/powiat-nakielski/gmina-kcynia/dwor-dobieszewko",
+          "slug": "dobieszewko-kcynia-dwor"
+        },
+        {
+          "nazwa": "Dobieszewo — Dwór",
+          "gmina": "Kcynia",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=67",
+          "slug": "dobieszewo-kcynia-dwor"
+        },
+        {
+          "nazwa": "Drążonek — Dwór",
+          "gmina": "Mrocza",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/106#page=1",
+          "slug": null
+        },
+        {
+          "nazwa": "Dziewierzewo — Dwór lub pastorówka (nr 34)",
+          "gmina": "Kcynia",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/105#page=1",
+          "slug": null
+        },
+        {
+          "nazwa": "Górki Dąbskie — Pałac",
+          "gmina": "Kcynia",
+          "rodzaj": "Pałac",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=67",
+          "slug": "gorki-dabskie"
+        },
+        {
+          "nazwa": "Grocholin — Dwór obronny",
+          "gmina": "Kcynia",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=67",
+          "slug": "grocholin-dwor-obronny"
+        },
+        {
+          "nazwa": "Grocholin — Pałac",
+          "gmina": "Kcynia",
+          "rodzaj": "Pałac",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=67",
+          "slug": "grocholin-palac"
+        },
+        {
+          "nazwa": "Iwno — Dwór (nr 25)",
+          "gmina": "Kcynia",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/105#page=3",
+          "slug": "iwno-kcynia-dwor"
+        },
+        {
+          "nazwa": "Izabela — Dwór",
+          "gmina": "Mrocza",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/106#page=1",
+          "slug": "izabela-mrocza"
+        },
+        {
+          "nazwa": "Jadwigowo — Dwór",
+          "gmina": "Mrocza",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/106#page=1",
+          "slug": null
+        },
+        {
+          "nazwa": "Kołaczkowo — Dwór",
+          "gmina": "Szubin",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/109#page=2",
+          "slug": null
+        },
+        {
+          "nazwa": "Królikowo — Pałac",
+          "gmina": "Szubin",
+          "rodzaj": "Pałac",
+          "stan": "Karta w katalogu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/109#page=3",
+          "slug": "krolikowo-palac"
+        },
+        {
+          "nazwa": "Królikowo — Stary dwór (nr 78)",
+          "gmina": "Szubin",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/109#page=3",
+          "slug": "krolikowo-stary-dwor"
+        },
+        {
+          "nazwa": "Krukówko — Dwór",
+          "gmina": "Mrocza",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/106#page=2",
+          "slug": null
+        },
+        {
+          "nazwa": "Lubaszcz — Pałac",
+          "gmina": "Nakło nad Notecią",
+          "rodzaj": "Pałac",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=69",
+          "slug": "lubaszcz"
+        },
+        {
+          "nazwa": "Matyldzin — Dwór",
+          "gmina": "Mrocza",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/106#page=2",
+          "slug": null
+        },
+        {
+          "nazwa": "Mechnacz — Dwór",
+          "gmina": "Kcynia",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=67",
+          "slug": null
+        },
+        {
+          "nazwa": "Miastowice — Dwór",
+          "gmina": "Kcynia",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=67",
+          "slug": "miastowice-kcynia-dwor"
+        },
+        {
+          "nazwa": "Minikowo — Pałac",
+          "gmina": "Nakło nad Notecią",
+          "rodzaj": "Pałac",
+          "stan": "Karta w katalogu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/107#page=2",
+          "slug": "minikowo-naklo"
+        },
+        {
+          "nazwa": "Modrakowo — Dwór",
+          "gmina": "Mrocza",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/106#page=2",
+          "slug": null
+        },
+        {
+          "nazwa": "Nakło nad Notecią — Zamek królewski (utracony)",
+          "gmina": "Nakło nad Notecią",
+          "rodzaj": "Zamek",
+          "stan": "Karta w katalogu.",
+          "url": "https://muzeum.naklo.pl/strona/1099-historia-nakla-nad-notecia",
+          "slug": "naklo-nad-notecia-zamek"
+        },
+        {
+          "nazwa": "Olszewka — Dwór (nr 20)",
+          "gmina": "Nakło nad Notecią",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/107#page=9",
+          "slug": null
+        },
+        {
+          "nazwa": "Orle — Zamek (ruina)",
+          "gmina": "Mrocza",
+          "rodzaj": "Zamek",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/106#page=5",
+          "slug": null
+        },
+        {
+          "nazwa": "Ostrowo — Dwór",
+          "gmina": "Mrocza",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/106#page=5",
+          "slug": null
+        },
+        {
+          "nazwa": "Pińsko — Dwór",
+          "gmina": "Szubin",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=70",
+          "slug": "pinsko"
+        },
+        {
+          "nazwa": "Potulice — Pałac",
+          "gmina": "Nakło nad Notecią",
+          "rodzaj": "Pałac",
+          "stan": "Karta w katalogu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/107#page=10",
+          "slug": "potulice-naklo"
+        },
+        {
+          "nazwa": "Rajgród — Dwór",
+          "gmina": "Mrocza",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=68",
+          "slug": null
+        },
+        {
+          "nazwa": "Retkowo — Dwór",
+          "gmina": "Szubin",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/109#page=4",
+          "slug": "retkowo-szubin"
+        },
+        {
+          "nazwa": "Rozpętek — Pałac",
+          "gmina": "Kcynia",
+          "rodzaj": "Pałac",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=68",
+          "slug": "rozpetek-kcynia-palac"
+        },
+        {
+          "nazwa": "Sadki — Dwór (ul. Lipowa 2)",
+          "gmina": "Sadki",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/108#page=3",
+          "slug": null
+        },
+        {
+          "nazwa": "Sadki — Dwór (ul. Wyrzyska 4)",
+          "gmina": "Sadki",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/108#page=3",
+          "slug": "sadki-wyrzyska"
+        },
+        {
+          "nazwa": "Sadowski Młyn — Dwór",
+          "gmina": "Sadki",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/108#page=3",
+          "slug": null
+        },
+        {
+          "nazwa": "Samoklęski Duże — Pałac",
+          "gmina": "Szubin",
+          "rodzaj": "Pałac",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=71",
+          "slug": "samokleski-duze"
+        },
+        {
+          "nazwa": "Samostrzel — Pałac",
+          "gmina": "Sadki",
+          "rodzaj": "Pałac",
+          "stan": "już ujęta",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=70",
+          "slug": "samostrzel"
+        },
+        {
+          "nazwa": "Sierniki — Dwór",
+          "gmina": "Kcynia",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=68",
+          "slug": "sierniki-kcynia-dwor"
+        },
+        {
+          "nazwa": "Słupy — Dwór",
+          "gmina": "Szubin",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=71",
+          "slug": "slupy-szubin"
+        },
+        {
+          "nazwa": "Smogulecka Wieś — Dwór",
+          "gmina": "Kcynia",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=68",
+          "slug": "smogulecka-wies-dwor"
+        },
+        {
+          "nazwa": "Suchary — Pałac (nr 1)",
+          "gmina": "Nakło nad Notecią",
+          "rodzaj": "Pałac",
+          "stan": "Karta w katalogu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/107#page=10",
+          "slug": "suchary"
+        },
+        {
+          "nazwa": "Suchoręcz — Dwór (nr 8)",
+          "gmina": "Kcynia",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/105#page=10",
+          "slug": null
+        },
+        {
+          "nazwa": "Szczepice — Dwór (nr 32)",
+          "gmina": "Kcynia",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/105#page=10",
+          "slug": null
+        },
+        {
+          "nazwa": "Szubin — Dwór (ul. Browarna 7–7a)",
+          "gmina": "Szubin",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/109#page=8",
+          "slug": null
+        },
+        {
+          "nazwa": "Szubin — Zamek (ruina)",
+          "gmina": "Szubin",
+          "rodzaj": "Zamek",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=71",
+          "slug": "szubin-zamek"
+        },
+        {
+          "nazwa": "Ślesin — Dwór",
+          "gmina": "Nakło nad Notecią",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/107#page=11",
+          "slug": "slesin-naklo"
+        },
+        {
+          "nazwa": "Tupadły — Dwór",
+          "gmina": "Kcynia",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=68",
+          "slug": null
+        },
+        {
+          "nazwa": "Witosław — Dwór (rozebrany)",
+          "gmina": "Mrocza",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://krajenski-park-krajobrazowy.rbip.mojregion.info/download/attachment/99/plan-ochrony-kpk-operat-zagospodarowania-przestrzennego.pdf#page=51",
+          "slug": null
+        },
+        {
+          "nazwa": "Wojsławiec — Dwór",
+          "gmina": "Szubin",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/109#page=12",
+          "slug": null
+        },
+        {
+          "nazwa": "Wyrza — Dwór",
+          "gmina": "Mrocza",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/106#page=6",
+          "slug": null
+        },
+        {
+          "nazwa": "Zalesie — Pałac",
+          "gmina": "Szubin",
+          "rodzaj": "Pałac",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=71",
+          "slug": "zalesie-szubin"
+        },
+        {
+          "nazwa": "Żędowo — Dwór",
+          "gmina": "Szubin",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/109#page=14",
+          "slug": null
+        },
+        {
+          "nazwa": "Żurawia — Dwór",
+          "gmina": "Kcynia",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=68",
+          "slug": "zurawia-kcynia-dwor"
+        }
+      ]
+    },
+    {
+      "slug": "radziejowski",
+      "nazwa": "Powiat radziejowski",
+      "uwagi": [
+        "Do wykazu wchodzą miejsca po stronie Księstwa w części dzisiejszej gminy Piotrków Kujawski. Osobno sprawdziłem przynależność Leszcz i Rzeczycy."
+      ],
+      "rezydencje": [
+        {
+          "nazwa": "Leszcze — Dwór nr 10",
+          "gmina": "Piotrków Kujawski",
+          "rodzaj": "Dwór",
+          "stan": "zachowany, rejestr 418/A, gmina używa także oznaczenia A/646",
+          "url": "https://zabytek.pl/pl/obiekty/g-260142",
+          "slug": "leszcze-piotrkow-kujawski"
+        },
+        {
+          "nazwa": "Rzeczyca — Dwór z zespołem folwarcznym",
+          "gmina": "Piotrków Kujawski",
+          "rodzaj": "Dwór",
+          "stan": "udokumentowany w studium, pozycja 62",
+          "url": "https://bip.piotrkowkujawski.pl/uploaded_files/serwis_files/attachments/uchwaly/63/c47e8663610f8001.pdf#page=122",
+          "slug": "rzeczyca-piotrkow-kujawski"
+        }
+      ]
+    },
+    {
+      "slug": "sepolenski",
+      "nazwa": "Powiat sępoleński",
+      "uwagi": [
+        "Pod uwagę biorę części dzisiejszych gmin Sośno i Więcbork. Sam Więcbork należał w badanym okresie do Prus Zachodnich."
+      ],
+      "rezydencje": [
+        {
+          "nazwa": "Dziedno — Dwór w zespole folwarcznym",
+          "gmina": "Sośno",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/06/KUJ-rej_21.05.2026.pdf#page=79",
+          "slug": "dziedno-dwor"
+        },
+        {
+          "nazwa": "Ostrówek — Dwór z ok. 1890 r.",
+          "gmina": "Sośno",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://mapa.targeo.pl/sosno%2C675838/gmina",
+          "slug": "ostrowek-sosno-dwor"
+        },
+        {
+          "nazwa": "Runowo Krajeńskie — Pałac z parkiem",
+          "gmina": "Więcbork",
+          "rodzaj": "Pałac",
+          "stan": "Już w kartotece",
+          "url": "https://dipp.info.pl/baza-dipp/kujawsko-pomorskie/powiat-sepolenski/gmina-wiecbork/palac-runowo-krajenskie",
+          "slug": "runowo-krajenskie"
+        },
+        {
+          "nazwa": "Wąwelno — Pałac Frenzla",
+          "gmina": "Sośno",
+          "rodzaj": "Pałac",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/06/KUJ-rej_21.05.2026.pdf#page=80",
+          "slug": "wawelno-palac"
+        }
+      ]
+    },
+    {
+      "slug": "swiecki",
+      "nazwa": "Powiat świecki",
+      "uwagi": [
+        "Badany odcinek obejmuje tylko zachodnią część gminy Pruszcz, w rejonie Mirowic i Nieciszewa."
+      ],
+      "rezydencje": [
+        {
+          "nazwa": "Mirowice — Dwór przy posesji nr 21",
+          "gmina": "Pruszcz",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://pruszcz.pl/sites/default/files/2025-06/STRATEGIA_ROZWOJU_GMINY_PRUSZCZ_NA_LATA_2016-2022.pdf#page=26",
+          "slug": "mirowice-dwor"
+        },
+        {
+          "nazwa": "Nieciszewo — Dwór z ok. 1870 roku i park",
+          "gmina": "Pruszcz",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://zabytek.pl/pl/obiekty/g-241468",
+          "slug": "nieciszewo-dwor"
+        }
+      ]
+    },
+    {
+      "slug": "torunski",
+      "nazwa": "Powiat toruński",
+      "uwagi": [
+        "Sprawdziłem źródła dotyczące części dzisiejszej gminy Wielka Nieszawka przy dawnej granicy. Sama wzmianka o osadzie nie poświadcza istnienia siedziby."
+      ],
+      "rezydencje": []
+    },
+    {
+      "slug": "tucholski",
+      "nazwa": "Powiat tucholski",
+      "uwagi": [
+        "Sprawdzam część gminy Lubiewo w rejonie Cierplewa i Wielonka, przy granicy dawnego powiatu bydgoskiego."
+      ],
+      "rezydencje": []
+    },
+    {
+      "slug": "zninski",
+      "nazwa": "Powiat żniński",
+      "uwagi": [
+        "Przejrzałem wykazy dla Barcina, Gąsawy, Janowca Wielkopolskiego, Łabiszyna, Rogowa i Żnina. Rezydencje i miejsca po dawnych zamkach występują tu obok siebie."
+      ],
+      "rezydencje": [
+        {
+          "nazwa": "Barcin — Dwór (ul. Dąbrowiecka 2)",
+          "gmina": "Barcin",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/306#page=1",
+          "slug": null
+        },
+        {
+          "nazwa": "Bekanówka — Dwór (nr 1)",
+          "gmina": "Żnin",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/312#page=1",
+          "slug": null
+        },
+        {
+          "nazwa": "Białożewin — Dwór (nr 41)",
+          "gmina": "Żnin",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/312#page=1",
+          "slug": "bialozewin-dwor"
+        },
+        {
+          "nazwa": "Bożejewiczki — Dwór (ul. Dębowa 10)",
+          "gmina": "Żnin",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/312#page=1",
+          "slug": "bozejewiczki-dwor"
+        },
+        {
+          "nazwa": "Brudzyń — Dwór",
+          "gmina": "Janowiec Wielkopolski",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=132",
+          "slug": "brudzyn"
+        },
+        {
+          "nazwa": "Brzyskorzystewko — Dwór",
+          "gmina": "Żnin",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=134",
+          "slug": "brzyskorzystewko-dwor"
+        },
+        {
+          "nazwa": "Cerekwica — Pałac",
+          "gmina": "Żnin",
+          "rodzaj": "Pałac",
+          "stan": "już ujęta",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=134",
+          "slug": "cerekwica"
+        },
+        {
+          "nazwa": "Chomiąża Szlachecka — Dwór",
+          "gmina": "Gąsawa",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=131",
+          "slug": "chomiaza-szlachecka"
+        },
+        {
+          "nazwa": "Gącz — Dwór",
+          "gmina": "Janowiec Wielkopolski",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/309#page=1",
+          "slug": "gacz-janowiec"
+        },
+        {
+          "nazwa": "Gąsawa — Dwór (ul. Jeziorna 11)",
+          "gmina": "Gąsawa",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/308#page=2",
+          "slug": "gasawa-jeziorna-11-dwor"
+        },
+        {
+          "nazwa": "Głowy — Dwór",
+          "gmina": "Gąsawa",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/308#page=4",
+          "slug": null
+        },
+        {
+          "nazwa": "Gogółkowo — Dwór (nr 16)",
+          "gmina": "Gąsawa",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=131",
+          "slug": "gogolkowo-dwor-16"
+        },
+        {
+          "nazwa": "Gogółkowo — Dwór zespołu północnego (nr 11)",
+          "gmina": "Gąsawa",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/308#page=4",
+          "slug": "gogolkowo-dwor-11"
+        },
+        {
+          "nazwa": "Gorzyce — Dwór (nr 35)",
+          "gmina": "Żnin",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/312#page=3",
+          "slug": "gorzyce-znin-dwor"
+        },
+        {
+          "nazwa": "Gościeszyn — Dwór",
+          "gmina": "Rogowo",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://bip.rogowo.paluki.pl/pliki/rogowo-paluki/zalaczniki/125/gminna-ewidencja-zabytkow-gminy-rogowo.pdf#page=1",
+          "slug": "goscieszyn-rogowo"
+        },
+        {
+          "nazwa": "Grochowiska Szlacheckie — Dwór",
+          "gmina": "Rogowo",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=134",
+          "slug": "grochowiska-szlacheckie"
+        },
+        {
+          "nazwa": "Janowiec Wielkopolski — Pałac (ul. Szkolna)",
+          "gmina": "Janowiec Wielkopolski",
+          "rodzaj": "Pałac",
+          "stan": "Karta w katalogu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/309#page=2",
+          "slug": "janowiec-wielkopolski-palac"
+        },
+        {
+          "nazwa": "Jeżewo — Dwór (nr 34)",
+          "gmina": "Łabiszyn",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/310#page=1",
+          "slug": null
+        },
+        {
+          "nazwa": "Kaczkówko — Dwór",
+          "gmina": "Żnin",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=135",
+          "slug": "kaczkowko-dwor"
+        },
+        {
+          "nazwa": "Kąpie — Dwór",
+          "gmina": "Łabiszyn",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2026/2458/oryginal/akt.pdf",
+          "slug": null
+        },
+        {
+          "nazwa": "Kołdrąb — Pałac",
+          "gmina": "Janowiec Wielkopolski",
+          "rodzaj": "Pałac",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=132",
+          "slug": "koldrab"
+        },
+        {
+          "nazwa": "Komratowo — Dwór (nr 13)",
+          "gmina": "Gąsawa",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/308#page=5",
+          "slug": null
+        },
+        {
+          "nazwa": "Krotoszyn — Pałac",
+          "gmina": "Barcin",
+          "rodzaj": "Pałac",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=131",
+          "slug": "krotoszyn-barcin-palac"
+        },
+        {
+          "nazwa": "Laskowo — Dwór",
+          "gmina": "Janowiec Wielkopolski",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=132",
+          "slug": "laskowo-janowiec"
+        },
+        {
+          "nazwa": "Lubostroń — Pałac",
+          "gmina": "Łabiszyn",
+          "rodzaj": "Pałac",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=133",
+          "slug": "lubostron"
+        },
+        {
+          "nazwa": "Łabiszyn — Dwór (ul. Bydgoska 1)",
+          "gmina": "Łabiszyn",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/310#page=2",
+          "slug": "labiszyn-dwor-bydgoska"
+        },
+        {
+          "nazwa": "Łabiszyn — Dwór (ul. Parkowa 1)",
+          "gmina": "Łabiszyn",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/310#page=3",
+          "slug": "labiszyn-dwor-na-wyspie"
+        },
+        {
+          "nazwa": "Łabiszyn — Zamek (stanowisko archeologiczne)",
+          "gmina": "Łabiszyn",
+          "rodzaj": "Zamek",
+          "stan": "Karta w katalogu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2026/2458/oryginal/akt.pdf#page=70",
+          "slug": "labiszyn-zamek"
+        },
+        {
+          "nazwa": "Łysinin — Dwór",
+          "gmina": "Gąsawa",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=131",
+          "slug": "lysinin-dwor"
+        },
+        {
+          "nazwa": "Marcinkowo Dolne — Dwór",
+          "gmina": "Gąsawa",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=131",
+          "slug": "marcinkowo-dolne"
+        },
+        {
+          "nazwa": "Marcinkowo Górne — Dwór",
+          "gmina": "Gąsawa",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=132",
+          "slug": "marcinkowo-gorne"
+        },
+        {
+          "nazwa": "Młodocin — Pałac",
+          "gmina": "Barcin",
+          "rodzaj": "Pałac",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=131",
+          "slug": "mlodocin-barcin-palac"
+        },
+        {
+          "nazwa": "Murczynek — Dwór (nr 4–5)",
+          "gmina": "Żnin",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/312#page=6",
+          "slug": "murczynek-dwor"
+        },
+        {
+          "nazwa": "Nadborowo — Dwór (nr 6)",
+          "gmina": "Żnin",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/312#page=6",
+          "slug": "nadborowo-dwor"
+        },
+        {
+          "nazwa": "Nowa Wieś Pałucka — Dwór (nr 28)",
+          "gmina": "Gąsawa",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/308#page=6",
+          "slug": null
+        },
+        {
+          "nazwa": "Obudno — Pałac",
+          "gmina": "Gąsawa",
+          "rodzaj": "Pałac",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=132",
+          "slug": "obudno"
+        },
+        {
+          "nazwa": "Ośno — Dwór (nr 1)",
+          "gmina": "Janowiec Wielkopolski",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/309#page=6",
+          "slug": null
+        },
+        {
+          "nazwa": "Paryż — Dwór (nr 14)",
+          "gmina": "Żnin",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/312#page=6",
+          "slug": null
+        },
+        {
+          "nazwa": "Piechcin — Pałac",
+          "gmina": "Barcin",
+          "rodzaj": "Pałac",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=131",
+          "slug": "piechcin"
+        },
+        {
+          "nazwa": "Pniewy — Dwór (nr 1)",
+          "gmina": "Gąsawa",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/308#page=6",
+          "slug": null
+        },
+        {
+          "nazwa": "Posługowo — Dwór",
+          "gmina": "Janowiec Wielkopolski",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/309#page=6",
+          "slug": null
+        },
+        {
+          "nazwa": "Puzdrowiec — Dwór",
+          "gmina": "Janowiec Wielkopolski",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/309#page=6",
+          "slug": null
+        },
+        {
+          "nazwa": "Sarbinowo — Dwór",
+          "gmina": "Janowiec Wielkopolski",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=132",
+          "slug": "sarbinowo-drugie"
+        },
+        {
+          "nazwa": "Sielec — Dwór",
+          "gmina": "Żnin",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=135",
+          "slug": "sielec-znin"
+        },
+        {
+          "nazwa": "Słębowo — Pałac",
+          "gmina": "Żnin",
+          "rodzaj": "Pałac",
+          "stan": "Karta w katalogu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/312#page=8",
+          "slug": "slebowo-palac"
+        },
+        {
+          "nazwa": "Sobiejuchy — Dwór",
+          "gmina": "Żnin",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=135",
+          "slug": "sobiejuchy"
+        },
+        {
+          "nazwa": "Szelejewo — Dwór (nr 1)",
+          "gmina": "Gąsawa",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/308#page=7",
+          "slug": "szelejewo-gasawa-dwor"
+        },
+        {
+          "nazwa": "Tonowo — Dwór",
+          "gmina": "Janowiec Wielkopolski",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=133",
+          "slug": "tonowo"
+        },
+        {
+          "nazwa": "Uścikowo — Pałac",
+          "gmina": "Żnin",
+          "rodzaj": "Pałac",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=135",
+          "slug": "uscikowo-palac"
+        },
+        {
+          "nazwa": "Wenecja — Dwór",
+          "gmina": "Żnin",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=135",
+          "slug": "wenecja-dwor"
+        },
+        {
+          "nazwa": "Wenecja — Zamek (ruina)",
+          "gmina": "Żnin",
+          "rodzaj": "Zamek",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=135",
+          "slug": "wenecja-zamek"
+        },
+        {
+          "nazwa": "Wilczkowo — Dwór (nr 5)",
+          "gmina": "Żnin",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/312#page=10",
+          "slug": null
+        },
+        {
+          "nazwa": "Włoszanowo — Dwór",
+          "gmina": "Janowiec Wielkopolski",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/309#page=8",
+          "slug": "wloszanowo"
+        },
+        {
+          "nazwa": "Wola — Dwór",
+          "gmina": "Rogowo",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=134",
+          "slug": "wola-rogowo"
+        },
+        {
+          "nazwa": "Wójcin — Dwór",
+          "gmina": "Żnin",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/312#page=10",
+          "slug": null
+        },
+        {
+          "nazwa": "Załachowo — Dwór (nr 18)",
+          "gmina": "Łabiszyn",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2026/2458/oryginal/akt.pdf#page=104",
+          "slug": null
+        },
+        {
+          "nazwa": "Złotniki — Dwór (spalony)",
+          "gmina": "Rogowo",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://nid.pl/wp-content/uploads/2026/08/KUJ-rej_13.08.2026.pdf#page=134",
+          "slug": "zlotniki-rogowo"
+        },
+        {
+          "nazwa": "Złotowo — Dwór (nr 6)",
+          "gmina": "Barcin",
+          "rodzaj": "Dwór",
+          "stan": "Pozycja udokumentowana. Karta w opracowaniu.",
+          "url": "https://www.torun.wkz.gov.pl/bip/art/files/306#page=6",
+          "slug": null
+        },
+        {
+          "nazwa": "Żnin — Dwór arcybiskupów gnieźnieńskich (utracony)",
+          "gmina": "Żnin",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://gminaznin.pl/cms/16411",
+          "slug": "znin-dwor-arcybiskupow"
+        }
+      ]
+    },
+    {
+      "slug": "wieruszowski",
+      "nazwa": "Powiat wieruszowski",
+      "uwagi": [
+        "Badany obszar to przede wszystkim lewy brzeg Prosny w dzisiejszych gminach Wieruszów i Bolesławiec. Każdą siedzibę w pasie rzeki sprawdzam względem mapy z epoki i znanych zmian koryta."
+      ],
+      "rezydencje": [
+        {
+          "nazwa": "Dobrydział — Dwór i park",
+          "gmina": "Wieruszów",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://www.powiat-wieruszowski.pl/edc_media/Node/Item-00325/Files/0007/Upload.pdf#page=12",
+          "slug": "dobrydzial-wieruszow"
+        },
+        {
+          "nazwa": "Lubczyna — Dwór Sczanieckich",
+          "gmina": "Wieruszów",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://www.wuoz-lodz.pl/files/docs/wieruszowski_17.02.2026.pdf#page=5",
+          "slug": "lubczyna-wieruszow"
+        },
+        {
+          "nazwa": "Mieczków — Dawny dwór lub pałacyk",
+          "gmina": "Wieruszów",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://www.powiat-wieruszowski.pl/edc_media/Manager/Wydawnictwa-foldery/Opowiesci-wieruszowskie.pdf#page=63",
+          "slug": "mieczkow-wieruszow"
+        },
+        {
+          "nazwa": "Nawrotów (koło Teklinowa) — Dwór Raczyńskich",
+          "gmina": "Wieruszów",
+          "rodzaj": "Dwór",
+          "stan": "Karta w katalogu.",
+          "url": "https://www.wuoz-lodz.pl/files/docs/wieruszowski_17.02.2026.pdf#page=5",
+          "slug": "nawrotow-wieruszow"
+        },
+        {
+          "nazwa": "Podbolesławiec — Zamek bolesławiecki",
+          "gmina": "Bolesławiec",
+          "rodzaj": "Zamek",
+          "stan": "Karta w katalogu.",
+          "url": "https://zabytek.pl/pl/obiekty/boleslawiec-ruiny-zamku-podboleslawiec",
+          "slug": "podboleslawiec-zamek"
+        },
+        {
+          "nazwa": "Wieruszów (Podzamcze) — Zamek i późniejszy pałac na Wzgórzu Zamkowym",
+          "gmina": "Wieruszów",
+          "rodzaj": "Zamek",
+          "stan": "Karta w katalogu.",
+          "url": "https://www.powiat-wieruszowski.pl/edc_media/Manager/Wydawnictwa-foldery/szlak%20pogranicza%20doliny%20prosny.pdf#page=10",
+          "slug": "wieruszow-podzamcze-zamek"
+        }
+      ]
+    },
+    {
+      "slug": "kluczborski",
+      "nazwa": "Powiat kluczborski",
+      "uwagi": [
+        "Sprawdziłem północny skraj gminy Byczyna, w szczególności Janówkę i Józefówkę. W dostępnych źródłach na tym odcinku nie udało się potwierdzić odrębnej rezydencji. Miasto Byczyna leżało po stronie śląskiej."
+      ],
+      "rezydencje": []
+    }
+  ]
+}
